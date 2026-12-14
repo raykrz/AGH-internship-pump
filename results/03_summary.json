@@ -1,0 +1,58 @@
+{
+  "model": "frame_ae",
+  "params": 3184,
+  "macs": 187392,
+  "int8_bytes": 9928,
+  "tflite_ops": [
+    "CONV_2D",
+    "RESHAPE"
+  ],
+  "arena_activation_peak_bytes": 4880,
+  "arena_activation_total_bytes": 14152,
+  "threshold": 0.2825877368450165,
+  "threshold_int8": 0.28515559434890747,
+  "int8_vs_float_pearson_validation": 0.9998261028974336,
+  "auc_train_split": {
+    "AUC anomaly": 0.974,
+    "AUC inlet": 1.0,
+    "AUC outlet": 0.9481,
+    "AUC sham": 0.8325,
+    "AUC distractor": 0.6076
+  },
+  "baseline_threshold": 179.43168511078915,
+  "variants": [
+    {
+      "model": "frame_ae",
+      "params": 3184,
+      "MACs": 187392,
+      "val_loss": 0.1773,
+      "AUC anomaly": 0.974,
+      "AUC inlet": 1.0,
+      "AUC outlet": 0.9481,
+      "AUC sham": 0.8325,
+      "AUC distractor": 0.6076
+    },
+    {
+      "model": "conv_dense_ae",
+      "params": 67368,
+      "MACs": 296704,
+      "val_loss": 0.2941,
+      "AUC anomaly": 0.9698,
+      "AUC inlet": 0.999,
+      "AUC outlet": 0.9407,
+      "AUC sham": 0.7923,
+      "AUC distractor": 0.6072
+    },
+    {
+      "model": "dense_ae",
+      "params": 80536,
+      "MACs": 78080,
+      "val_loss": 0.3459,
+      "AUC anomaly": 0.9625,
+      "AUC inlet": 0.9971,
+      "AUC outlet": 0.9279,
+      "AUC sham": 0.7509,
+      "AUC distractor": 0.5846
+    }
+  ]
+}

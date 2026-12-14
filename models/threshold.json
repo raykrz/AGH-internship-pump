@@ -1,0 +1,37 @@
+{
+  "threshold": 0.2825877368450165,
+  "method": "percentile of validation-normal scores (float Keras model)",
+  "percentile": 99,
+  "model": "frame_ae",
+  "score_definition": {
+    "input": "one window of log-mel dB values, float32 shape (61, 40), layout (time, mel), exactly as in features/windows_*.npz",
+    "normalisation": "x_norm = (x - mean) / std, with mean and std (shape (40,)) from models/norm.npz broadcast over the mel axis; applied BEFORE the model",
+    "model_input_shape": [
+      1,
+      61,
+      40
+    ],
+    "score": "mean((model(x_norm) - x_norm) ** 2) over all 61*40 values of the window (plain mean, no weighting); one score per window",
+    "compare_against": "x_norm in float32 (not a quantised copy)",
+    "alarm_window": "score > threshold",
+    "int8_model": "quantise x_norm with the tflite input scale/zero_point: q = clip(round(x_norm / scale) + zero_point, -128, 127); dequantise the output: r = (q_out - zero_point_out) * scale_out; score = mean((r - x_norm) ** 2) with the float x_norm"
+  },
+  "validation_clips": [
+    "train/normal/S1_normal_006.wav",
+    "train/normal/S2_normal_002.wav",
+    "train/normal/S3_normal_003.wav",
+    "train/normal/S4_normal_009.wav",
+    "train/normal/S5_normal_007.wav",
+    "train/normal/S5_normal_013.wav",
+    "train/normal/S5_normal_015.wav",
+    "train/normal/S6_normal_002.wav",
+    "train/normal/S6_normal_011.wav",
+    "train/normal/S6_normal_013.wav"
+  ],
+  "n_validation_windows": 1180,
+  "n_training_windows": 5897,
+  "seed": 42,
+  "threshold_int8": 0.28515559434890747,
+  "threshold_int8_method": "same rule (99th percentile of validation-normal) on int8 TFLite scores; use it on the board",
+  "int8_vs_float_pearson_validation": 0.9998261028974336
+}

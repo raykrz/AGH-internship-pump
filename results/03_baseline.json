@@ -1,0 +1,14 @@
+{
+  "name": "Mahalanobis (Ledoit-Wolf) on per-bin mean and std",
+  "file": "models/baseline.npz",
+  "keys": [
+    "mu",
+    "precision",
+    "threshold",
+    "percentile",
+    "description"
+  ],
+  "score": "features f = concat(mean over time axis, std over time axis (numpy default ddof=0)) of the RAW dB window (61, 40) -> 80 values (first 40 = means, last 40 = stds); score = (f - mu) @ precision @ (f - mu) (squared Mahalanobis distance, float64); anomalous if score > threshold. No normalisation step.",
+  "threshold": 179.43168511078915,
+  "percentile": 99
+}

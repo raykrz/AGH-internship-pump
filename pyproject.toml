@@ -1,0 +1,21 @@
+[project]
+name = "pump-anomaly"
+version = "0.1.0"
+description = "On-device acoustic anomaly detection for a USB air pump (ESP32-S3, TinyML)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "soundfile",
+    "librosa",
+    "scikit-learn",
+    "matplotlib",
+    "tensorflow",
+    "jupyterlab",
+    "ipykernel",
+    "nbconvert",
+]
+
+[tool.uv]
+package = false

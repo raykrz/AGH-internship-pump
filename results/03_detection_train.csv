@@ -1,0 +1,18 @@
+target,kind,severity,label,windows,rate
+anomaly,anomaly_inlet,1,inlet1,78,1.0
+anomaly,anomaly_inlet,2,inlet2,81,1.0
+anomaly,anomaly_outlet,1,outlet1,80,1.0
+anomaly,anomaly_outlet,2,outlet2,79,0.569620253164557
+distractor,distractor,0,door,29,0.4482758620689655
+normal (training),anomaly_inlet,1,inlet1,221,0.04524886877828054
+normal (training),anomaly_inlet,2,inlet2,224,0.017857142857142856
+normal (training),anomaly_outlet,1,outlet1,223,0.06278026905829596
+normal (training),anomaly_outlet,2,outlet2,222,0.0990990990990991
+normal (training),distractor,0,door,81,0.0
+normal (training),normal,0,normal,4484,0.04705619982158787
+normal (training),sham,0,sham_inlet,220,0.05
+normal (training),sham,0,sham_outlet,222,0.05855855855855856
+normal (validation),normal,0,normal,1180,0.010169491525423728
+off,off,0,off,72,1.0
+sham,sham,0,sham_inlet,77,0.5064935064935064
+sham,sham,0,sham_outlet,79,0.3291139240506329
