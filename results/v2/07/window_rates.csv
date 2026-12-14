@@ -1,0 +1,253 @@
+session,group,windows,above,rate,gated,gate_rate,above_after_gate,scorer
+all,normal,7077,455,0.06429277942631058,0,0.0,455,E4
+all,normal (normal clips only),5664,337,0.05949858757062147,0,0.0,337,E4
+all,anomaly inlet1,78,78,1.0,0,0.0,78,E4
+all,anomaly inlet2,81,81,1.0,0,0.0,81,E4
+all,anomaly outlet1,80,80,1.0,0,0.0,80,E4
+all,anomaly outlet2,79,51,0.6455696202531646,0,0.0,51,E4
+all,sham,156,88,0.5641025641025641,0,0.0,88,E4
+all,door,29,6,0.20689655172413793,0,0.0,6,E4
+all,off,72,0,0.0,72,1.0,0,E4
+S1,normal,674,1,0.001483679525222552,0,0.0,1,E4
+S1,normal (normal clips only),472,0,0.0,0,0.0,0,E4
+S1,anomaly inlet1,15,15,1.0,0,0.0,15,E4
+S1,anomaly inlet2,0,0,,0,,0,E4
+S1,anomaly outlet1,7,7,1.0,0,0.0,7,E4
+S1,anomaly outlet2,14,4,0.2857142857142857,0,0.0,4,E4
+S1,sham,29,0,0.0,0,0.0,0,E4
+S1,door,7,2,0.2857142857142857,0,0.0,2,E4
+S1,off,0,0,,0,,0,E4
+S2,normal,674,2,0.002967359050445104,0,0.0,2,E4
+S2,normal (normal clips only),472,1,0.00211864406779661,0,0.0,1,E4
+S2,anomaly inlet1,7,7,1.0,0,0.0,7,E4
+S2,anomaly inlet2,15,15,1.0,0,0.0,15,E4
+S2,anomaly outlet1,14,14,1.0,0,0.0,14,E4
+S2,anomaly outlet2,7,3,0.42857142857142855,0,0.0,3,E4
+S2,sham,21,7,0.3333333333333333,0,0.0,7,E4
+S2,door,8,1,0.125,0,0.0,1,E4
+S2,off,18,0,0.0,18,1.0,0,E4
+S3,normal,633,1,0.001579778830963665,0,0.0,1,E4
+S3,normal (normal clips only),472,1,0.00211864406779661,0,0.0,1,E4
+S3,anomaly inlet1,7,7,1.0,0,0.0,7,E4
+S3,anomaly inlet2,0,0,,0,,0,E4
+S3,anomaly outlet1,8,8,1.0,0,0.0,8,E4
+S3,anomaly outlet2,7,0,0.0,0,0.0,0,E4
+S3,sham,28,11,0.39285714285714285,0,0.0,11,E4
+S3,door,7,0,0.0,0,0.0,0,E4
+S3,off,0,0,,0,,0,E4
+S4,normal,1084,3,0.0027675276752767526,0,0.0,3,E4
+S4,normal (normal clips only),944,3,0.0031779661016949155,0,0.0,3,E4
+S4,anomaly inlet1,7,7,1.0,0,0.0,7,E4
+S4,anomaly inlet2,14,14,1.0,0,0.0,14,E4
+S4,anomaly outlet1,7,7,1.0,0,0.0,7,E4
+S4,anomaly outlet2,7,6,0.8571428571428571,0,0.0,6,E4
+S4,sham,14,13,0.9285714285714286,0,0.0,13,E4
+S4,door,0,0,,0,,0,E4
+S4,off,18,0,0.0,18,1.0,0,E4
+S5,normal,2254,132,0.05856255545696539,0,0.0,132,E4
+S5,normal (normal clips only),1888,109,0.057733050847457626,0,0.0,109,E4
+S5,anomaly inlet1,21,21,1.0,0,0.0,21,E4
+S5,anomaly inlet2,30,30,1.0,0,0.0,30,E4
+S5,anomaly outlet1,15,15,1.0,0,0.0,15,E4
+S5,anomaly outlet2,23,17,0.7391304347826086,0,0.0,17,E4
+S5,sham,43,36,0.8372093023255814,0,0.0,36,E4
+S5,door,0,0,,0,,0,E4
+S5,off,18,0,0.0,18,1.0,0,E4
+S6,normal,1758,316,0.17974971558589306,0,0.0,316,E4
+S6,normal (normal clips only),1416,223,0.1574858757062147,0,0.0,223,E4
+S6,anomaly inlet1,21,21,1.0,0,0.0,21,E4
+S6,anomaly inlet2,22,22,1.0,0,0.0,22,E4
+S6,anomaly outlet1,29,29,1.0,0,0.0,29,E4
+S6,anomaly outlet2,21,21,1.0,0,0.0,21,E4
+S6,sham,21,21,1.0,0,0.0,21,E4
+S6,door,7,3,0.42857142857142855,0,0.0,3,E4
+S6,off,18,0,0.0,18,1.0,0,E4
+all,normal,7077,427,0.06033630069238378,0,0.0,427,E5
+all,normal (normal clips only),5664,371,0.06550141242937853,0,0.0,371,E5
+all,anomaly inlet1,78,78,1.0,0,0.0,78,E5
+all,anomaly inlet2,81,67,0.8271604938271605,0,0.0,67,E5
+all,anomaly outlet1,80,80,1.0,0,0.0,80,E5
+all,anomaly outlet2,79,43,0.5443037974683544,0,0.0,43,E5
+all,sham,156,40,0.2564102564102564,0,0.0,40,E5
+all,door,29,6,0.20689655172413793,0,0.0,6,E5
+all,off,72,0,0.0,72,1.0,0,E5
+S1,normal,674,0,0.0,0,0.0,0,E5
+S1,normal (normal clips only),472,0,0.0,0,0.0,0,E5
+S1,anomaly inlet1,15,15,1.0,0,0.0,15,E5
+S1,anomaly inlet2,0,0,,0,,0,E5
+S1,anomaly outlet1,7,7,1.0,0,0.0,7,E5
+S1,anomaly outlet2,14,4,0.2857142857142857,0,0.0,4,E5
+S1,sham,29,0,0.0,0,0.0,0,E5
+S1,door,7,2,0.2857142857142857,0,0.0,2,E5
+S1,off,0,0,,0,,0,E5
+S2,normal,674,0,0.0,0,0.0,0,E5
+S2,normal (normal clips only),472,0,0.0,0,0.0,0,E5
+S2,anomaly inlet1,7,7,1.0,0,0.0,7,E5
+S2,anomaly inlet2,15,10,0.6666666666666666,0,0.0,10,E5
+S2,anomaly outlet1,14,14,1.0,0,0.0,14,E5
+S2,anomaly outlet2,7,0,0.0,0,0.0,0,E5
+S2,sham,21,0,0.0,0,0.0,0,E5
+S2,door,8,2,0.25,0,0.0,2,E5
+S2,off,18,0,0.0,18,1.0,0,E5
+S3,normal,633,43,0.0679304897314376,0,0.0,43,E5
+S3,normal (normal clips only),472,31,0.06567796610169492,0,0.0,31,E5
+S3,anomaly inlet1,7,7,1.0,0,0.0,7,E5
+S3,anomaly inlet2,0,0,,0,,0,E5
+S3,anomaly outlet1,8,8,1.0,0,0.0,8,E5
+S3,anomaly outlet2,7,5,0.7142857142857143,0,0.0,5,E5
+S3,sham,28,13,0.4642857142857143,0,0.0,13,E5
+S3,door,7,0,0.0,0,0.0,0,E5
+S3,off,0,0,,0,,0,E5
+S4,normal,1084,0,0.0,0,0.0,0,E5
+S4,normal (normal clips only),944,0,0.0,0,0.0,0,E5
+S4,anomaly inlet1,7,7,1.0,0,0.0,7,E5
+S4,anomaly inlet2,14,12,0.8571428571428571,0,0.0,12,E5
+S4,anomaly outlet1,7,7,1.0,0,0.0,7,E5
+S4,anomaly outlet2,7,0,0.0,0,0.0,0,E5
+S4,sham,14,3,0.21428571428571427,0,0.0,3,E5
+S4,door,0,0,,0,,0,E5
+S4,off,18,0,0.0,18,1.0,0,E5
+S5,normal,2254,1,0.00044365572315882877,0,0.0,1,E5
+S5,normal (normal clips only),1888,0,0.0,0,0.0,0,E5
+S5,anomaly inlet1,21,21,1.0,0,0.0,21,E5
+S5,anomaly inlet2,30,23,0.7666666666666667,0,0.0,23,E5
+S5,anomaly outlet1,15,15,1.0,0,0.0,15,E5
+S5,anomaly outlet2,23,13,0.5652173913043478,0,0.0,13,E5
+S5,sham,43,3,0.06976744186046512,0,0.0,3,E5
+S5,door,0,0,,0,,0,E5
+S5,off,18,0,0.0,18,1.0,0,E5
+S6,normal,1758,383,0.21786120591581343,0,0.0,383,E5
+S6,normal (normal clips only),1416,340,0.2401129943502825,0,0.0,340,E5
+S6,anomaly inlet1,21,21,1.0,0,0.0,21,E5
+S6,anomaly inlet2,22,22,1.0,0,0.0,22,E5
+S6,anomaly outlet1,29,29,1.0,0,0.0,29,E5
+S6,anomaly outlet2,21,21,1.0,0,0.0,21,E5
+S6,sham,21,21,1.0,0,0.0,21,E5
+S6,door,7,2,0.2857142857142857,0,0.0,2,E5
+S6,off,18,0,0.0,18,1.0,0,E5
+all,normal,7077,270,0.03815175922000848,0,0.0,270,E4_no_outlet2
+all,normal (normal clips only),5664,236,0.041666666666666664,0,0.0,236,E4_no_outlet2
+all,anomaly inlet1,78,78,1.0,0,0.0,78,E4_no_outlet2
+all,anomaly inlet2,81,81,1.0,0,0.0,81,E4_no_outlet2
+all,anomaly outlet1,80,80,1.0,0,0.0,80,E4_no_outlet2
+all,anomaly outlet2,79,7,0.08860759493670886,0,0.0,7,E4_no_outlet2
+all,sham,156,38,0.24358974358974358,0,0.0,38,E4_no_outlet2
+all,door,29,3,0.10344827586206896,1,0.034482758620689655,3,E4_no_outlet2
+all,off,72,0,0.0,72,1.0,0,E4_no_outlet2
+S1,normal,674,7,0.010385756676557863,0,0.0,7,E4_no_outlet2
+S1,normal (normal clips only),472,4,0.00847457627118644,0,0.0,4,E4_no_outlet2
+S1,anomaly inlet1,15,15,1.0,0,0.0,15,E4_no_outlet2
+S1,anomaly inlet2,0,0,,0,,0,E4_no_outlet2
+S1,anomaly outlet1,7,7,1.0,0,0.0,7,E4_no_outlet2
+S1,anomaly outlet2,14,1,0.07142857142857142,0,0.0,1,E4_no_outlet2
+S1,sham,29,0,0.0,0,0.0,0,E4_no_outlet2
+S1,door,7,0,0.0,1,0.14285714285714285,0,E4_no_outlet2
+S1,off,0,0,,0,,0,E4_no_outlet2
+S2,normal,674,0,0.0,0,0.0,0,E4_no_outlet2
+S2,normal (normal clips only),472,0,0.0,0,0.0,0,E4_no_outlet2
+S2,anomaly inlet1,7,7,1.0,0,0.0,7,E4_no_outlet2
+S2,anomaly inlet2,15,15,1.0,0,0.0,15,E4_no_outlet2
+S2,anomaly outlet1,14,14,1.0,0,0.0,14,E4_no_outlet2
+S2,anomaly outlet2,7,0,0.0,0,0.0,0,E4_no_outlet2
+S2,sham,21,0,0.0,0,0.0,0,E4_no_outlet2
+S2,door,8,1,0.125,0,0.0,1,E4_no_outlet2
+S2,off,18,0,0.0,18,1.0,0,E4_no_outlet2
+S3,normal,633,5,0.007898894154818325,0,0.0,5,E4_no_outlet2
+S3,normal (normal clips only),472,4,0.00847457627118644,0,0.0,4,E4_no_outlet2
+S3,anomaly inlet1,7,7,1.0,0,0.0,7,E4_no_outlet2
+S3,anomaly inlet2,0,0,,0,,0,E4_no_outlet2
+S3,anomaly outlet1,8,8,1.0,0,0.0,8,E4_no_outlet2
+S3,anomaly outlet2,7,0,0.0,0,0.0,0,E4_no_outlet2
+S3,sham,28,12,0.42857142857142855,0,0.0,12,E4_no_outlet2
+S3,door,7,1,0.14285714285714285,0,0.0,1,E4_no_outlet2
+S3,off,0,0,,0,,0,E4_no_outlet2
+S4,normal,1084,0,0.0,0,0.0,0,E4_no_outlet2
+S4,normal (normal clips only),944,0,0.0,0,0.0,0,E4_no_outlet2
+S4,anomaly inlet1,7,7,1.0,0,0.0,7,E4_no_outlet2
+S4,anomaly inlet2,14,14,1.0,0,0.0,14,E4_no_outlet2
+S4,anomaly outlet1,7,7,1.0,0,0.0,7,E4_no_outlet2
+S4,anomaly outlet2,7,0,0.0,0,0.0,0,E4_no_outlet2
+S4,sham,14,2,0.14285714285714285,0,0.0,2,E4_no_outlet2
+S4,door,0,0,,0,,0,E4_no_outlet2
+S4,off,18,0,0.0,18,1.0,0,E4_no_outlet2
+S5,normal,2254,24,0.01064773735581189,0,0.0,24,E4_no_outlet2
+S5,normal (normal clips only),1888,24,0.012711864406779662,0,0.0,24,E4_no_outlet2
+S5,anomaly inlet1,21,21,1.0,0,0.0,21,E4_no_outlet2
+S5,anomaly inlet2,30,30,1.0,0,0.0,30,E4_no_outlet2
+S5,anomaly outlet1,15,15,1.0,0,0.0,15,E4_no_outlet2
+S5,anomaly outlet2,23,2,0.08695652173913043,0,0.0,2,E4_no_outlet2
+S5,sham,43,17,0.3953488372093023,0,0.0,17,E4_no_outlet2
+S5,door,0,0,,0,,0,E4_no_outlet2
+S5,off,18,0,0.0,18,1.0,0,E4_no_outlet2
+S6,normal,1758,234,0.13310580204778158,0,0.0,234,E4_no_outlet2
+S6,normal (normal clips only),1416,204,0.1440677966101695,0,0.0,204,E4_no_outlet2
+S6,anomaly inlet1,21,21,1.0,0,0.0,21,E4_no_outlet2
+S6,anomaly inlet2,22,22,1.0,0,0.0,22,E4_no_outlet2
+S6,anomaly outlet1,29,29,1.0,0,0.0,29,E4_no_outlet2
+S6,anomaly outlet2,21,4,0.19047619047619047,0,0.0,4,E4_no_outlet2
+S6,sham,21,7,0.3333333333333333,0,0.0,7,E4_no_outlet2
+S6,door,7,1,0.14285714285714285,0,0.0,1,E4_no_outlet2
+S6,off,18,0,0.0,18,1.0,0,E4_no_outlet2
+all,normal,7077,8,0.0011304224954076585,0,0.0,8,E5_no_outlet2
+all,normal (normal clips only),5664,7,0.0012358757062146894,0,0.0,7,E5_no_outlet2
+all,anomaly inlet1,78,78,1.0,0,0.0,78,E5_no_outlet2
+all,anomaly inlet2,81,81,1.0,0,0.0,81,E5_no_outlet2
+all,anomaly outlet1,80,80,1.0,0,0.0,80,E5_no_outlet2
+all,anomaly outlet2,79,6,0.0759493670886076,0,0.0,6,E5_no_outlet2
+all,sham,156,37,0.23717948717948717,0,0.0,37,E5_no_outlet2
+all,door,29,3,0.10344827586206896,0,0.0,3,E5_no_outlet2
+all,off,72,0,0.0,72,1.0,0,E5_no_outlet2
+S1,normal,674,0,0.0,0,0.0,0,E5_no_outlet2
+S1,normal (normal clips only),472,0,0.0,0,0.0,0,E5_no_outlet2
+S1,anomaly inlet1,15,15,1.0,0,0.0,15,E5_no_outlet2
+S1,anomaly inlet2,0,0,,0,,0,E5_no_outlet2
+S1,anomaly outlet1,7,7,1.0,0,0.0,7,E5_no_outlet2
+S1,anomaly outlet2,14,1,0.07142857142857142,0,0.0,1,E5_no_outlet2
+S1,sham,29,0,0.0,0,0.0,0,E5_no_outlet2
+S1,door,7,0,0.0,0,0.0,0,E5_no_outlet2
+S1,off,0,0,,0,,0,E5_no_outlet2
+S2,normal,674,0,0.0,0,0.0,0,E5_no_outlet2
+S2,normal (normal clips only),472,0,0.0,0,0.0,0,E5_no_outlet2
+S2,anomaly inlet1,7,7,1.0,0,0.0,7,E5_no_outlet2
+S2,anomaly inlet2,15,15,1.0,0,0.0,15,E5_no_outlet2
+S2,anomaly outlet1,14,14,1.0,0,0.0,14,E5_no_outlet2
+S2,anomaly outlet2,7,0,0.0,0,0.0,0,E5_no_outlet2
+S2,sham,21,0,0.0,0,0.0,0,E5_no_outlet2
+S2,door,8,2,0.25,0,0.0,2,E5_no_outlet2
+S2,off,18,0,0.0,18,1.0,0,E5_no_outlet2
+S3,normal,633,2,0.00315955766192733,0,0.0,2,E5_no_outlet2
+S3,normal (normal clips only),472,1,0.00211864406779661,0,0.0,1,E5_no_outlet2
+S3,anomaly inlet1,7,7,1.0,0,0.0,7,E5_no_outlet2
+S3,anomaly inlet2,0,0,,0,,0,E5_no_outlet2
+S3,anomaly outlet1,8,8,1.0,0,0.0,8,E5_no_outlet2
+S3,anomaly outlet2,7,0,0.0,0,0.0,0,E5_no_outlet2
+S3,sham,28,12,0.42857142857142855,0,0.0,12,E5_no_outlet2
+S3,door,7,1,0.14285714285714285,0,0.0,1,E5_no_outlet2
+S3,off,0,0,,0,,0,E5_no_outlet2
+S4,normal,1084,0,0.0,0,0.0,0,E5_no_outlet2
+S4,normal (normal clips only),944,0,0.0,0,0.0,0,E5_no_outlet2
+S4,anomaly inlet1,7,7,1.0,0,0.0,7,E5_no_outlet2
+S4,anomaly inlet2,14,14,1.0,0,0.0,14,E5_no_outlet2
+S4,anomaly outlet1,7,7,1.0,0,0.0,7,E5_no_outlet2
+S4,anomaly outlet2,7,0,0.0,0,0.0,0,E5_no_outlet2
+S4,sham,14,2,0.14285714285714285,0,0.0,2,E5_no_outlet2
+S4,door,0,0,,0,,0,E5_no_outlet2
+S4,off,18,0,0.0,18,1.0,0,E5_no_outlet2
+S5,normal,2254,5,0.0022182786157941437,0,0.0,5,E5_no_outlet2
+S5,normal (normal clips only),1888,5,0.0026483050847457626,0,0.0,5,E5_no_outlet2
+S5,anomaly inlet1,21,21,1.0,0,0.0,21,E5_no_outlet2
+S5,anomaly inlet2,30,30,1.0,0,0.0,30,E5_no_outlet2
+S5,anomaly outlet1,15,15,1.0,0,0.0,15,E5_no_outlet2
+S5,anomaly outlet2,23,4,0.17391304347826086,0,0.0,4,E5_no_outlet2
+S5,sham,43,17,0.3953488372093023,0,0.0,17,E5_no_outlet2
+S5,door,0,0,,0,,0,E5_no_outlet2
+S5,off,18,0,0.0,18,1.0,0,E5_no_outlet2
+S6,normal,1758,1,0.0005688282138794084,0,0.0,1,E5_no_outlet2
+S6,normal (normal clips only),1416,1,0.0007062146892655367,0,0.0,1,E5_no_outlet2
+S6,anomaly inlet1,21,21,1.0,0,0.0,21,E5_no_outlet2
+S6,anomaly inlet2,22,22,1.0,0,0.0,22,E5_no_outlet2
+S6,anomaly outlet1,29,29,1.0,0,0.0,29,E5_no_outlet2
+S6,anomaly outlet2,21,1,0.047619047619047616,0,0.0,1,E5_no_outlet2
+S6,sham,21,6,0.2857142857142857,0,0.0,6,E5_no_outlet2
+S6,door,7,0,0.0,0,0.0,0,E5_no_outlet2
+S6,off,18,0,0.0,18,1.0,0,E5_no_outlet2

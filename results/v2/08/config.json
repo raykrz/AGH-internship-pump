@@ -1,0 +1,100 @@
+{
+  "notebook": "08_alarm_rule_and_freeze",
+  "seed": 42,
+  "data": [
+    "features/windows_train.npz",
+    "features/windows_train.csv",
+    "dataset/metadata.csv (split == train rows; test rows: file names only, for the manifest)",
+    "results/v2/0{5,6,7}/{oof_window_scores,inner_ratios,fold_calibration,event_summary}.csv",
+    "results/v2/06/gate_oof.csv",
+    "results/v2/07/gate_oof.csv",
+    "results/v2/06/gate_params_all_train.json"
+  ],
+  "scorers": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E5_no_outlet2"
+  ],
+  "left_out": [
+    "Ecal_E2 (4 sessions only, rejected in 06)",
+    "E4_no_outlet2 (not in the brief's 7 scorers)"
+  ],
+  "gates": {
+    "E0-E3": "results/v2/06/gate_oof.csv",
+    "E4, E5, E5_no_outlet2": "results/v2/07/gate_oof.csv (own P(nothing) > 0.5)"
+  },
+  "rules": {
+    "2-of-3": [
+      2,
+      3
+    ],
+    "3-of-4": [
+      3,
+      4
+    ],
+    "3 consecutive": [
+      3,
+      3
+    ],
+    "4 consecutive": [
+      4,
+      4
+    ]
+  },
+  "release_variant_m": 2,
+  "target_fp": [
+    0.01,
+    0.005,
+    0.002
+  ],
+  "threshold_recompute": "per outer fold: c = calib.choose_c(saved inner ratios, target_fp); threshold = c x saved train_median; no refit",
+  "selection": {
+    "hit_min": 0.9,
+    "order": [
+      "c1_pass",
+      "fa_per_h",
+      "nuisance",
+      "simplicity",
+      "rule_rank",
+      "target_rank"
+    ],
+    "simplicity": {
+      "E1": 1,
+      "E2": 2,
+      "E3": 3,
+      "E4": 4,
+      "E5": 4,
+      "E5_no_outlet2": 4,
+      "E0": 5
+    },
+    "rule_rank": {
+      "2-of-3": 0,
+      "3 consecutive": 1,
+      "3-of-4": 2,
+      "4 consecutive": 3
+    },
+    "last_tie_break": "target_fp closest to 1 % (contract default)"
+  },
+  "events": {
+    "zone_offsets": [
+      0.5,
+      0.5
+    ],
+    "fa_exclusion": [
+      0.0,
+      2.0
+    ],
+    "hop_s": 0.5
+  },
+  "freeze": {
+    "scorer": "E1",
+    "feature_set": "v1",
+    "fit": "LedoitWolf on target == normal windows of all 6 sessions",
+    "threshold": "LOSO over all 6 train sessions; ratio = held-out normal score / median of that model's own training-normal scores; c = calib.choose_c(pooled ratios, target_fp); threshold = c x median of the final model's training-normal scores",
+    "gate": "pumpdet.gate.fit_gate on all train windows"
+  }
+}

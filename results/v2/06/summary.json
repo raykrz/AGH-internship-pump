@@ -1,0 +1,2049 @@
+{
+  "note": "development estimates: train split, outer leave-one-session-out (E-cal: over S2/S4/S5/S6 only), 2-of-3",
+  "gain_check": {
+    "door (post-slam dip)": {
+      "trials": 4.0,
+      "shift_db": -14.180943459854053,
+      "spread_db": 3.1683832157956804,
+      "spread_max": 3.4765975279321863,
+      "uniform_share": 0.9498733894195536,
+      "corr_pump_stopped": 0.7339046944351515
+    },
+    "door (whole cue)": {
+      "trials": 4.0,
+      "shift_db": -3.364614343078728,
+      "spread_db": 0.9843278822318606,
+      "spread_max": 1.0053056635031223,
+      "uniform_share": 0.9210462842638238,
+      "corr_pump_stopped": 0.6727724381936473
+    },
+    "sham_inlet": {
+      "trials": 11.0,
+      "shift_db": -0.40280649114669764,
+      "spread_db": 1.1712555794612791,
+      "spread_max": 1.7816205308050903,
+      "uniform_share": 0.13126319419084478,
+      "corr_pump_stopped": 0.25431040042273406
+    },
+    "sham_outlet": {
+      "trials": 11.0,
+      "shift_db": 0.49309935880842726,
+      "spread_db": 0.709554201072319,
+      "spread_max": 1.476062294665283,
+      "uniform_share": 0.31980693419577616,
+      "corr_pump_stopped": -0.17369976739002374
+    },
+    "inlet1": {
+      "trials": 11.0,
+      "shift_db": -7.286892722598805,
+      "spread_db": 7.828457820914239,
+      "spread_max": 8.561391229581927,
+      "uniform_share": 0.46941388600865036,
+      "corr_pump_stopped": 0.9241763670489421
+    },
+    "inlet2": {
+      "trials": 11.0,
+      "shift_db": -1.006118376326231,
+      "spread_db": 2.358340171352316,
+      "spread_max": 3.103361880365196,
+      "uniform_share": 0.1550941048935833,
+      "corr_pump_stopped": 0.5871267718828262
+    },
+    "outlet1": {
+      "trials": 11.0,
+      "shift_db": -3.031501424561224,
+      "spread_db": 2.7715734191380106,
+      "spread_max": 4.382697528315083,
+      "uniform_share": 0.5879168292996597,
+      "corr_pump_stopped": 0.6377095850330023
+    },
+    "outlet2": {
+      "trials": 11.0,
+      "shift_db": 0.472550788543692,
+      "spread_db": 1.051767279989423,
+      "spread_max": 1.5214195830089818,
+      "uniform_share": 0.18809658331273624,
+      "corr_pump_stopped": -0.17400572956154128
+    },
+    "no change (normal clip)": {
+      "trials": 48.0,
+      "shift_db": 0.014370308136321563,
+      "spread_db": 0.6252637602828974,
+      "spread_max": 1.7829053268063697,
+      "uniform_share": 0.06122134752906393,
+      "corr_pump_stopped": 0.012587828986456464
+    },
+    "pump stopped (off \u2212 normal)": {
+      "trials": 4.0,
+      "shift_db": -15.091652618348597,
+      "spread_db": 10.247086035849996,
+      "spread_max": 10.453026564656678,
+      "uniform_share": 0.6848928197881603,
+      "corr_pump_stopped": 0.9970353178431781
+    }
+  },
+  "ungated": {
+    "E1": {
+      "window_fp_normal": {
+        "all": {
+          "above": 175,
+          "windows": 7077,
+          "rate": 0.024727992087042534
+        },
+        "S1": {
+          "above": 164,
+          "windows": 674,
+          "rate": 0.2433234421364985
+        },
+        "S2": {
+          "above": 2,
+          "windows": 674,
+          "rate": 0.002967359050445104
+        },
+        "S3": {
+          "above": 0,
+          "windows": 633,
+          "rate": 0.0
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 1,
+          "windows": 2254,
+          "rate": 0.00044365572315882877
+        },
+        "S6": {
+          "above": 8,
+          "windows": 1758,
+          "rate": 0.004550625711035267
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 8,
+          "hours": 0.7866666666666666,
+          "per_h": 10.16949152542373,
+          "upper95_per_h": 18.349130993893624
+        },
+        "off clips": {
+          "episodes": 4,
+          "hours": 0.01,
+          "per_h": 400.0,
+          "upper95_per_h": 915.3519026637573
+        },
+        "normal + off clips": {
+          "episodes": 12,
+          "hours": 0.7966666666666666,
+          "per_h": 15.062761506276152,
+          "upper95_per_h": 24.404898740479094
+        },
+        "trial clips (outside cue)": {
+          "episodes": 5,
+          "hours": 0.21208333333333335,
+          "per_h": 23.575638506876228,
+          "upper95_per_h": 49.57030212373218
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 37,
+          "carry_in": 2,
+          "miss": 5,
+          "trials": 44,
+          "hit_ci95": [
+            0.6993467862283123,
+            0.9335565387971044
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "blockage excl outlet2": {
+          "hit": 32,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 33,
+          "hit_ci95": [
+            0.8424060277275032,
+            0.9992330879249519
+          ],
+          "median_delay_s": 2.05
+        },
+        "inlet1": {
+          "hit": 10,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 1.65
+        },
+        "inlet2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet1": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.0
+        },
+        "outlet2": {
+          "hit": 5,
+          "carry_in": 1,
+          "miss": 5,
+          "trials": 11,
+          "hit_ci95": [
+            0.16748809406370715,
+            0.7662064023406548
+          ],
+          "median_delay_s": 5.0
+        },
+        "finger 1": {
+          "hit": 21,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 22,
+          "hit_ci95": [
+            0.7715556023323666,
+            0.9988498524734264
+          ],
+          "median_delay_s": 1.9000000000000004
+        },
+        "finger 2": {
+          "hit": 16,
+          "carry_in": 1,
+          "miss": 5,
+          "trials": 22,
+          "hit_ci95": [
+            0.49777879873365116,
+            0.892710751629603
+          ],
+          "median_delay_s": 2.6
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 7,
+          "carry_in": 0,
+          "quiet": 4
+        },
+        "sham_outlet": {
+          "nuisance": 2,
+          "carry_in": 1,
+          "quiet": 8
+        },
+        "door": {
+          "nuisance": 4,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 9,
+          "carry_in": 1,
+          "quiet": 12
+        },
+        "sham + door": {
+          "nuisance": 13,
+          "carry_in": 1,
+          "quiet": 12
+        }
+      },
+      "c_per_fold": {
+        "S1": 4.8959,
+        "S2": 9.7868,
+        "S3": 6.7636,
+        "S4": 6.9888,
+        "S5": 8.0991,
+        "S6": 6.9265
+      }
+    },
+    "E2": {
+      "window_fp_normal": {
+        "all": {
+          "above": 177,
+          "windows": 7077,
+          "rate": 0.025010597710894446
+        },
+        "S1": {
+          "above": 169,
+          "windows": 674,
+          "rate": 0.2507418397626113
+        },
+        "S2": {
+          "above": 0,
+          "windows": 674,
+          "rate": 0.0
+        },
+        "S3": {
+          "above": 0,
+          "windows": 633,
+          "rate": 0.0
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 3,
+          "windows": 2254,
+          "rate": 0.0013309671694764862
+        },
+        "S6": {
+          "above": 5,
+          "windows": 1758,
+          "rate": 0.002844141069397042
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 4,
+          "hours": 0.7866666666666666,
+          "per_h": 5.084745762711865,
+          "upper95_per_h": 11.635829271149458
+        },
+        "off clips": {
+          "episodes": 4,
+          "hours": 0.01,
+          "per_h": 400.0,
+          "upper95_per_h": 915.3519026637573
+        },
+        "normal + off clips": {
+          "episodes": 8,
+          "hours": 0.7966666666666666,
+          "per_h": 10.0418410041841,
+          "upper95_per_h": 18.11880717388659
+        },
+        "trial clips (outside cue)": {
+          "episodes": 4,
+          "hours": 0.21208333333333335,
+          "per_h": 18.860510805500983,
+          "upper95_per_h": 43.160011127564196
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 34,
+          "carry_in": 2,
+          "miss": 8,
+          "trials": 44,
+          "hit_ci95": [
+            0.6215570524344807,
+            0.8852664860614043
+          ],
+          "median_delay_s": 2.2
+        },
+        "blockage excl outlet2": {
+          "hit": 32,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 33,
+          "hit_ci95": [
+            0.8424060277275032,
+            0.9992330879249519
+          ],
+          "median_delay_s": 2.15
+        },
+        "inlet1": {
+          "hit": 10,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 1.8000000000000003
+        },
+        "inlet2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet1": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.3
+        },
+        "outlet2": {
+          "hit": 2,
+          "carry_in": 1,
+          "miss": 8,
+          "trials": 11,
+          "hit_ci95": [
+            0.02283119829995967,
+            0.5177558523601726
+          ],
+          "median_delay_s": 5.1
+        },
+        "finger 1": {
+          "hit": 21,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 22,
+          "hit_ci95": [
+            0.7715556023323666,
+            0.9988498524734264
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "finger 2": {
+          "hit": 13,
+          "carry_in": 1,
+          "miss": 8,
+          "trials": 22,
+          "hit_ci95": [
+            0.36354696172973133,
+            0.7929068770028508
+          ],
+          "median_delay_s": 2.5
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 6,
+          "carry_in": 0,
+          "quiet": 5
+        },
+        "sham_outlet": {
+          "nuisance": 0,
+          "carry_in": 1,
+          "quiet": 10
+        },
+        "door": {
+          "nuisance": 4,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 6,
+          "carry_in": 1,
+          "quiet": 15
+        },
+        "sham + door": {
+          "nuisance": 10,
+          "carry_in": 1,
+          "quiet": 15
+        }
+      },
+      "c_per_fold": {
+        "S1": 4.8284,
+        "S2": 10.2246,
+        "S3": 6.5996,
+        "S4": 6.8393,
+        "S5": 7.4309,
+        "S6": 6.7728
+      }
+    },
+    "E3": {
+      "window_fp_normal": {
+        "all": {
+          "above": 178,
+          "windows": 7077,
+          "rate": 0.025151900522820403
+        },
+        "S1": {
+          "above": 169,
+          "windows": 674,
+          "rate": 0.2507418397626113
+        },
+        "S2": {
+          "above": 2,
+          "windows": 674,
+          "rate": 0.002967359050445104
+        },
+        "S3": {
+          "above": 0,
+          "windows": 633,
+          "rate": 0.0
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 3,
+          "windows": 2254,
+          "rate": 0.0013309671694764862
+        },
+        "S6": {
+          "above": 4,
+          "windows": 1758,
+          "rate": 0.0022753128555176336
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 5,
+          "hours": 0.7866666666666666,
+          "per_h": 6.3559322033898304,
+          "upper95_per_h": 13.36402742636636
+        },
+        "off clips": {
+          "episodes": 4,
+          "hours": 0.01,
+          "per_h": 400.0,
+          "upper95_per_h": 915.3519026637573
+        },
+        "normal + off clips": {
+          "episodes": 9,
+          "hours": 0.7966666666666666,
+          "per_h": 11.297071129707113,
+          "upper95_per_h": 19.71366078089807
+        },
+        "trial clips (outside cue)": {
+          "episodes": 4,
+          "hours": 0.21208333333333335,
+          "per_h": 18.860510805500983,
+          "upper95_per_h": 43.160011127564196
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 36,
+          "carry_in": 2,
+          "miss": 6,
+          "trials": 44,
+          "hit_ci95": [
+            0.6728631497537543,
+            0.9180811591192964
+          ],
+          "median_delay_s": 2.2
+        },
+        "blockage excl outlet2": {
+          "hit": 32,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 33,
+          "hit_ci95": [
+            0.8424060277275032,
+            0.9992330879249519
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "inlet1": {
+          "hit": 10,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 1.65
+        },
+        "inlet2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet1": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.2
+        },
+        "outlet2": {
+          "hit": 4,
+          "carry_in": 1,
+          "miss": 6,
+          "trials": 11,
+          "hit_ci95": [
+            0.10926344381909814,
+            0.6920952849883228
+          ],
+          "median_delay_s": 3.6999999999999997
+        },
+        "finger 1": {
+          "hit": 21,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 22,
+          "hit_ci95": [
+            0.7715556023323666,
+            0.9988498524734264
+          ],
+          "median_delay_s": 2.0
+        },
+        "finger 2": {
+          "hit": 15,
+          "carry_in": 1,
+          "miss": 6,
+          "trials": 22,
+          "hit_ci95": [
+            0.45127557242622957,
+            0.8613534784462021
+          ],
+          "median_delay_s": 2.5
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 6,
+          "carry_in": 0,
+          "quiet": 5
+        },
+        "sham_outlet": {
+          "nuisance": 2,
+          "carry_in": 1,
+          "quiet": 8
+        },
+        "door": {
+          "nuisance": 4,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 8,
+          "carry_in": 1,
+          "quiet": 13
+        },
+        "sham + door": {
+          "nuisance": 12,
+          "carry_in": 1,
+          "quiet": 13
+        }
+      },
+      "c_per_fold": {
+        "S1": 4.868,
+        "S2": 10.1537,
+        "S3": 6.5615,
+        "S4": 6.8123,
+        "S5": 7.4731,
+        "S6": 6.776
+      }
+    },
+    "Ecal_E2": {
+      "window_fp_normal": {
+        "all": {
+          "above": 8,
+          "windows": 5770,
+          "rate": 0.0013864818024263432
+        },
+        "S2": {
+          "above": 4,
+          "windows": 674,
+          "rate": 0.005934718100890208
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 1,
+          "windows": 2254,
+          "rate": 0.00044365572315882877
+        },
+        "S6": {
+          "above": 3,
+          "windows": 1758,
+          "rate": 0.0017064846416382253
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 2,
+          "hours": 0.6555555555555556,
+          "per_h": 3.0508474576271185,
+          "upper95_per_h": 9.603752982516593
+        },
+        "off clips": {
+          "episodes": 4,
+          "hours": 0.01,
+          "per_h": 400.0,
+          "upper95_per_h": 915.3519026637573
+        },
+        "normal + off clips": {
+          "episodes": 6,
+          "hours": 0.6655555555555556,
+          "per_h": 9.015025041736227,
+          "upper95_per_h": 17.793248893452855
+        },
+        "trial clips (outside cue)": {
+          "episodes": 0,
+          "hours": 0.1575,
+          "per_h": 0.0,
+          "upper95_per_h": 19.020522371771364
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 28,
+          "carry_in": 0,
+          "miss": 8,
+          "trials": 36,
+          "hit_ci95": [
+            0.6084823508426187,
+            0.8988494696550873
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "blockage excl outlet2": {
+          "hit": 26,
+          "carry_in": 0,
+          "miss": 2,
+          "trials": 28,
+          "hit_ci95": [
+            0.7649652268254092,
+            0.9912295032964729
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "inlet1": {
+          "hit": 8,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 8,
+          "hit_ci95": [
+            0.6305833524471808,
+            1.0
+          ],
+          "median_delay_s": 1.5999999999999996
+        },
+        "inlet2": {
+          "hit": 9,
+          "carry_in": 0,
+          "miss": 2,
+          "trials": 11,
+          "hit_ci95": [
+            0.48224414763982737,
+            0.9771688017000403
+          ],
+          "median_delay_s": 2.3
+        },
+        "outlet1": {
+          "hit": 9,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 9,
+          "hit_ci95": [
+            0.6637328831200572,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet2": {
+          "hit": 2,
+          "carry_in": 0,
+          "miss": 6,
+          "trials": 8,
+          "hit_ci95": [
+            0.031854026249944246,
+            0.6508557944128242
+          ],
+          "median_delay_s": 2.8
+        },
+        "finger 1": {
+          "hit": 17,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 17,
+          "hit_ci95": [
+            0.8049356770309068,
+            1.0
+          ],
+          "median_delay_s": 2.0
+        },
+        "finger 2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 8,
+          "trials": 19,
+          "hit_ci95": [
+            0.3349978440117354,
+            0.7974785610228372
+          ],
+          "median_delay_s": 2.3
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 3,
+          "carry_in": 0,
+          "quiet": 4
+        },
+        "sham_outlet": {
+          "nuisance": 0,
+          "carry_in": 0,
+          "quiet": 7
+        },
+        "door": {
+          "nuisance": 2,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 3,
+          "carry_in": 0,
+          "quiet": 11
+        },
+        "sham + door": {
+          "nuisance": 5,
+          "carry_in": 0,
+          "quiet": 11
+        }
+      },
+      "c_per_fold": {
+        "S2": 6.6649,
+        "S4": 11.3806,
+        "S5": 10.5896,
+        "S6": 8.4489
+      }
+    },
+    "E2_4sess": {
+      "window_fp_normal": {
+        "all": {
+          "above": 10,
+          "windows": 5770,
+          "rate": 0.0017331022530329288
+        },
+        "S2": {
+          "above": 6,
+          "windows": 674,
+          "rate": 0.008902077151335312
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 1,
+          "windows": 2254,
+          "rate": 0.00044365572315882877
+        },
+        "S6": {
+          "above": 3,
+          "windows": 1758,
+          "rate": 0.0017064846416382253
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 2,
+          "hours": 0.6555555555555556,
+          "per_h": 3.0508474576271185,
+          "upper95_per_h": 9.603752982516593
+        },
+        "off clips": {
+          "episodes": 4,
+          "hours": 0.01,
+          "per_h": 400.0,
+          "upper95_per_h": 915.3519026637573
+        },
+        "normal + off clips": {
+          "episodes": 6,
+          "hours": 0.6655555555555556,
+          "per_h": 9.015025041736227,
+          "upper95_per_h": 17.793248893452855
+        },
+        "trial clips (outside cue)": {
+          "episodes": 2,
+          "hours": 0.1575,
+          "per_h": 12.698412698412698,
+          "upper95_per_h": 39.973292837282465
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 27,
+          "carry_in": 0,
+          "miss": 9,
+          "trials": 36,
+          "hit_ci95": [
+            0.577970415421856,
+            0.8787967058761648
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "blockage excl outlet2": {
+          "hit": 27,
+          "carry_in": 0,
+          "miss": 1,
+          "trials": 28,
+          "hit_ci95": [
+            0.8165224024553763,
+            0.999096201244342
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "inlet1": {
+          "hit": 8,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 8,
+          "hit_ci95": [
+            0.6305833524471808,
+            1.0
+          ],
+          "median_delay_s": 1.5999999999999996
+        },
+        "inlet2": {
+          "hit": 10,
+          "carry_in": 0,
+          "miss": 1,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 2.1999999999999997
+        },
+        "outlet1": {
+          "hit": 9,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 9,
+          "hit_ci95": [
+            0.6637328831200572,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet2": {
+          "hit": 0,
+          "carry_in": 0,
+          "miss": 8,
+          "trials": 8,
+          "hit_ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "median_delay_s": NaN
+        },
+        "finger 1": {
+          "hit": 17,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 17,
+          "hit_ci95": [
+            0.8049356770309068,
+            1.0
+          ],
+          "median_delay_s": 2.0
+        },
+        "finger 2": {
+          "hit": 10,
+          "carry_in": 0,
+          "miss": 9,
+          "trials": 19,
+          "hit_ci95": [
+            0.28864324791699886,
+            0.7555253105338039
+          ],
+          "median_delay_s": 2.1999999999999997
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 5,
+          "carry_in": 0,
+          "quiet": 2
+        },
+        "sham_outlet": {
+          "nuisance": 0,
+          "carry_in": 0,
+          "quiet": 7
+        },
+        "door": {
+          "nuisance": 2,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 5,
+          "carry_in": 0,
+          "quiet": 9
+        },
+        "sham + door": {
+          "nuisance": 7,
+          "carry_in": 0,
+          "quiet": 9
+        }
+      },
+      "c_per_fold": {
+        "S2": 6.1925,
+        "S4": 10.6801,
+        "S5": 9.9045,
+        "S6": 7.7782
+      }
+    }
+  },
+  "gated": {
+    "E1": {
+      "window_fp_normal": {
+        "all": {
+          "above": 175,
+          "windows": 7077,
+          "rate": 0.024727992087042534
+        },
+        "S1": {
+          "above": 164,
+          "windows": 674,
+          "rate": 0.2433234421364985
+        },
+        "S2": {
+          "above": 2,
+          "windows": 674,
+          "rate": 0.002967359050445104
+        },
+        "S3": {
+          "above": 0,
+          "windows": 633,
+          "rate": 0.0
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 1,
+          "windows": 2254,
+          "rate": 0.00044365572315882877
+        },
+        "S6": {
+          "above": 8,
+          "windows": 1758,
+          "rate": 0.004550625711035267
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 8,
+          "hours": 0.7866666666666666,
+          "per_h": 10.16949152542373,
+          "upper95_per_h": 18.349130993893624
+        },
+        "off clips": {
+          "episodes": 0,
+          "hours": 0.01,
+          "per_h": 0.0,
+          "upper95_per_h": 299.573227355399
+        },
+        "normal + off clips": {
+          "episodes": 8,
+          "hours": 0.7966666666666666,
+          "per_h": 10.0418410041841,
+          "upper95_per_h": 18.11880717388659
+        },
+        "trial clips (outside cue)": {
+          "episodes": 5,
+          "hours": 0.21208333333333335,
+          "per_h": 23.575638506876228,
+          "upper95_per_h": 49.57030212373218
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 37,
+          "carry_in": 2,
+          "miss": 5,
+          "trials": 44,
+          "hit_ci95": [
+            0.6993467862283123,
+            0.9335565387971044
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "blockage excl outlet2": {
+          "hit": 32,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 33,
+          "hit_ci95": [
+            0.8424060277275032,
+            0.9992330879249519
+          ],
+          "median_delay_s": 2.05
+        },
+        "inlet1": {
+          "hit": 10,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 1.65
+        },
+        "inlet2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet1": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.0
+        },
+        "outlet2": {
+          "hit": 5,
+          "carry_in": 1,
+          "miss": 5,
+          "trials": 11,
+          "hit_ci95": [
+            0.16748809406370715,
+            0.7662064023406548
+          ],
+          "median_delay_s": 5.0
+        },
+        "finger 1": {
+          "hit": 21,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 22,
+          "hit_ci95": [
+            0.7715556023323666,
+            0.9988498524734264
+          ],
+          "median_delay_s": 1.9000000000000004
+        },
+        "finger 2": {
+          "hit": 16,
+          "carry_in": 1,
+          "miss": 5,
+          "trials": 22,
+          "hit_ci95": [
+            0.49777879873365116,
+            0.892710751629603
+          ],
+          "median_delay_s": 2.6
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 7,
+          "carry_in": 0,
+          "quiet": 4
+        },
+        "sham_outlet": {
+          "nuisance": 2,
+          "carry_in": 1,
+          "quiet": 8
+        },
+        "door": {
+          "nuisance": 4,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 9,
+          "carry_in": 1,
+          "quiet": 12
+        },
+        "sham + door": {
+          "nuisance": 13,
+          "carry_in": 1,
+          "quiet": 12
+        }
+      },
+      "c_per_fold": {
+        "S1": 4.8959,
+        "S2": 9.7868,
+        "S3": 6.7636,
+        "S4": 6.9888,
+        "S5": 8.0991,
+        "S6": 6.9265
+      }
+    },
+    "E2": {
+      "window_fp_normal": {
+        "all": {
+          "above": 177,
+          "windows": 7077,
+          "rate": 0.025010597710894446
+        },
+        "S1": {
+          "above": 169,
+          "windows": 674,
+          "rate": 0.2507418397626113
+        },
+        "S2": {
+          "above": 0,
+          "windows": 674,
+          "rate": 0.0
+        },
+        "S3": {
+          "above": 0,
+          "windows": 633,
+          "rate": 0.0
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 3,
+          "windows": 2254,
+          "rate": 0.0013309671694764862
+        },
+        "S6": {
+          "above": 5,
+          "windows": 1758,
+          "rate": 0.002844141069397042
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 4,
+          "hours": 0.7866666666666666,
+          "per_h": 5.084745762711865,
+          "upper95_per_h": 11.635829271149458
+        },
+        "off clips": {
+          "episodes": 0,
+          "hours": 0.01,
+          "per_h": 0.0,
+          "upper95_per_h": 299.573227355399
+        },
+        "normal + off clips": {
+          "episodes": 4,
+          "hours": 0.7966666666666666,
+          "per_h": 5.02092050209205,
+          "upper95_per_h": 11.489772836783565
+        },
+        "trial clips (outside cue)": {
+          "episodes": 4,
+          "hours": 0.21208333333333335,
+          "per_h": 18.860510805500983,
+          "upper95_per_h": 43.160011127564196
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 34,
+          "carry_in": 2,
+          "miss": 8,
+          "trials": 44,
+          "hit_ci95": [
+            0.6215570524344807,
+            0.8852664860614043
+          ],
+          "median_delay_s": 2.2
+        },
+        "blockage excl outlet2": {
+          "hit": 32,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 33,
+          "hit_ci95": [
+            0.8424060277275032,
+            0.9992330879249519
+          ],
+          "median_delay_s": 2.15
+        },
+        "inlet1": {
+          "hit": 10,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 1.8000000000000003
+        },
+        "inlet2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet1": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.3
+        },
+        "outlet2": {
+          "hit": 2,
+          "carry_in": 1,
+          "miss": 8,
+          "trials": 11,
+          "hit_ci95": [
+            0.02283119829995967,
+            0.5177558523601726
+          ],
+          "median_delay_s": 5.1
+        },
+        "finger 1": {
+          "hit": 21,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 22,
+          "hit_ci95": [
+            0.7715556023323666,
+            0.9988498524734264
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "finger 2": {
+          "hit": 13,
+          "carry_in": 1,
+          "miss": 8,
+          "trials": 22,
+          "hit_ci95": [
+            0.36354696172973133,
+            0.7929068770028508
+          ],
+          "median_delay_s": 2.5
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 6,
+          "carry_in": 0,
+          "quiet": 5
+        },
+        "sham_outlet": {
+          "nuisance": 0,
+          "carry_in": 1,
+          "quiet": 10
+        },
+        "door": {
+          "nuisance": 4,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 6,
+          "carry_in": 1,
+          "quiet": 15
+        },
+        "sham + door": {
+          "nuisance": 10,
+          "carry_in": 1,
+          "quiet": 15
+        }
+      },
+      "c_per_fold": {
+        "S1": 4.8284,
+        "S2": 10.2246,
+        "S3": 6.5996,
+        "S4": 6.8393,
+        "S5": 7.4309,
+        "S6": 6.7728
+      }
+    },
+    "E3": {
+      "window_fp_normal": {
+        "all": {
+          "above": 178,
+          "windows": 7077,
+          "rate": 0.025151900522820403
+        },
+        "S1": {
+          "above": 169,
+          "windows": 674,
+          "rate": 0.2507418397626113
+        },
+        "S2": {
+          "above": 2,
+          "windows": 674,
+          "rate": 0.002967359050445104
+        },
+        "S3": {
+          "above": 0,
+          "windows": 633,
+          "rate": 0.0
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 3,
+          "windows": 2254,
+          "rate": 0.0013309671694764862
+        },
+        "S6": {
+          "above": 4,
+          "windows": 1758,
+          "rate": 0.0022753128555176336
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 5,
+          "hours": 0.7866666666666666,
+          "per_h": 6.3559322033898304,
+          "upper95_per_h": 13.36402742636636
+        },
+        "off clips": {
+          "episodes": 0,
+          "hours": 0.01,
+          "per_h": 0.0,
+          "upper95_per_h": 299.573227355399
+        },
+        "normal + off clips": {
+          "episodes": 5,
+          "hours": 0.7966666666666666,
+          "per_h": 6.276150627615063,
+          "upper95_per_h": 13.19627812812745
+        },
+        "trial clips (outside cue)": {
+          "episodes": 4,
+          "hours": 0.21208333333333335,
+          "per_h": 18.860510805500983,
+          "upper95_per_h": 43.160011127564196
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 36,
+          "carry_in": 2,
+          "miss": 6,
+          "trials": 44,
+          "hit_ci95": [
+            0.6728631497537543,
+            0.9180811591192964
+          ],
+          "median_delay_s": 2.2
+        },
+        "blockage excl outlet2": {
+          "hit": 32,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 33,
+          "hit_ci95": [
+            0.8424060277275032,
+            0.9992330879249519
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "inlet1": {
+          "hit": 10,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 1.65
+        },
+        "inlet2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet1": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 11,
+          "hit_ci95": [
+            0.7150858470818456,
+            1.0
+          ],
+          "median_delay_s": 2.2
+        },
+        "outlet2": {
+          "hit": 4,
+          "carry_in": 1,
+          "miss": 6,
+          "trials": 11,
+          "hit_ci95": [
+            0.10926344381909814,
+            0.6920952849883228
+          ],
+          "median_delay_s": 3.6999999999999997
+        },
+        "finger 1": {
+          "hit": 21,
+          "carry_in": 1,
+          "miss": 0,
+          "trials": 22,
+          "hit_ci95": [
+            0.7715556023323666,
+            0.9988498524734264
+          ],
+          "median_delay_s": 2.0
+        },
+        "finger 2": {
+          "hit": 15,
+          "carry_in": 1,
+          "miss": 6,
+          "trials": 22,
+          "hit_ci95": [
+            0.45127557242622957,
+            0.8613534784462021
+          ],
+          "median_delay_s": 2.5
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 6,
+          "carry_in": 0,
+          "quiet": 5
+        },
+        "sham_outlet": {
+          "nuisance": 2,
+          "carry_in": 1,
+          "quiet": 8
+        },
+        "door": {
+          "nuisance": 4,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 8,
+          "carry_in": 1,
+          "quiet": 13
+        },
+        "sham + door": {
+          "nuisance": 12,
+          "carry_in": 1,
+          "quiet": 13
+        }
+      },
+      "c_per_fold": {
+        "S1": 4.868,
+        "S2": 10.1537,
+        "S3": 6.5615,
+        "S4": 6.8123,
+        "S5": 7.4731,
+        "S6": 6.776
+      }
+    },
+    "Ecal_E2": {
+      "window_fp_normal": {
+        "all": {
+          "above": 8,
+          "windows": 5770,
+          "rate": 0.0013864818024263432
+        },
+        "S2": {
+          "above": 4,
+          "windows": 674,
+          "rate": 0.005934718100890208
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 1,
+          "windows": 2254,
+          "rate": 0.00044365572315882877
+        },
+        "S6": {
+          "above": 3,
+          "windows": 1758,
+          "rate": 0.0017064846416382253
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 2,
+          "hours": 0.6555555555555556,
+          "per_h": 3.0508474576271185,
+          "upper95_per_h": 9.603752982516593
+        },
+        "off clips": {
+          "episodes": 0,
+          "hours": 0.01,
+          "per_h": 0.0,
+          "upper95_per_h": 299.573227355399
+        },
+        "normal + off clips": {
+          "episodes": 2,
+          "hours": 0.6655555555555556,
+          "per_h": 3.005008347245409,
+          "upper95_per_h": 9.459456193129865
+        },
+        "trial clips (outside cue)": {
+          "episodes": 0,
+          "hours": 0.1575,
+          "per_h": 0.0,
+          "upper95_per_h": 19.020522371771364
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 28,
+          "carry_in": 0,
+          "miss": 8,
+          "trials": 36,
+          "hit_ci95": [
+            0.6084823508426187,
+            0.8988494696550873
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "blockage excl outlet2": {
+          "hit": 26,
+          "carry_in": 0,
+          "miss": 2,
+          "trials": 28,
+          "hit_ci95": [
+            0.7649652268254092,
+            0.9912295032964729
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "inlet1": {
+          "hit": 8,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 8,
+          "hit_ci95": [
+            0.6305833524471808,
+            1.0
+          ],
+          "median_delay_s": 1.5999999999999996
+        },
+        "inlet2": {
+          "hit": 9,
+          "carry_in": 0,
+          "miss": 2,
+          "trials": 11,
+          "hit_ci95": [
+            0.48224414763982737,
+            0.9771688017000403
+          ],
+          "median_delay_s": 2.3
+        },
+        "outlet1": {
+          "hit": 9,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 9,
+          "hit_ci95": [
+            0.6637328831200572,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet2": {
+          "hit": 2,
+          "carry_in": 0,
+          "miss": 6,
+          "trials": 8,
+          "hit_ci95": [
+            0.031854026249944246,
+            0.6508557944128242
+          ],
+          "median_delay_s": 2.8
+        },
+        "finger 1": {
+          "hit": 17,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 17,
+          "hit_ci95": [
+            0.8049356770309068,
+            1.0
+          ],
+          "median_delay_s": 2.0
+        },
+        "finger 2": {
+          "hit": 11,
+          "carry_in": 0,
+          "miss": 8,
+          "trials": 19,
+          "hit_ci95": [
+            0.3349978440117354,
+            0.7974785610228372
+          ],
+          "median_delay_s": 2.3
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 3,
+          "carry_in": 0,
+          "quiet": 4
+        },
+        "sham_outlet": {
+          "nuisance": 0,
+          "carry_in": 0,
+          "quiet": 7
+        },
+        "door": {
+          "nuisance": 2,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 3,
+          "carry_in": 0,
+          "quiet": 11
+        },
+        "sham + door": {
+          "nuisance": 5,
+          "carry_in": 0,
+          "quiet": 11
+        }
+      },
+      "c_per_fold": {
+        "S2": 6.6649,
+        "S4": 11.3806,
+        "S5": 10.5896,
+        "S6": 8.4489
+      }
+    },
+    "E2_4sess": {
+      "window_fp_normal": {
+        "all": {
+          "above": 10,
+          "windows": 5770,
+          "rate": 0.0017331022530329288
+        },
+        "S2": {
+          "above": 6,
+          "windows": 674,
+          "rate": 0.008902077151335312
+        },
+        "S4": {
+          "above": 0,
+          "windows": 1084,
+          "rate": 0.0
+        },
+        "S5": {
+          "above": 1,
+          "windows": 2254,
+          "rate": 0.00044365572315882877
+        },
+        "S6": {
+          "above": 3,
+          "windows": 1758,
+          "rate": 0.0017064846416382253
+        }
+      },
+      "false_alarms": {
+        "normal clips": {
+          "episodes": 2,
+          "hours": 0.6555555555555556,
+          "per_h": 3.0508474576271185,
+          "upper95_per_h": 9.603752982516593
+        },
+        "off clips": {
+          "episodes": 0,
+          "hours": 0.01,
+          "per_h": 0.0,
+          "upper95_per_h": 299.573227355399
+        },
+        "normal + off clips": {
+          "episodes": 2,
+          "hours": 0.6655555555555556,
+          "per_h": 3.005008347245409,
+          "upper95_per_h": 9.459456193129865
+        },
+        "trial clips (outside cue)": {
+          "episodes": 2,
+          "hours": 0.1575,
+          "per_h": 12.698412698412698,
+          "upper95_per_h": 39.973292837282465
+        }
+      },
+      "blockage": {
+        "all blockage": {
+          "hit": 27,
+          "carry_in": 0,
+          "miss": 9,
+          "trials": 36,
+          "hit_ci95": [
+            0.577970415421856,
+            0.8787967058761648
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "blockage excl outlet2": {
+          "hit": 27,
+          "carry_in": 0,
+          "miss": 1,
+          "trials": 28,
+          "hit_ci95": [
+            0.8165224024553763,
+            0.999096201244342
+          ],
+          "median_delay_s": 2.0999999999999996
+        },
+        "inlet1": {
+          "hit": 8,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 8,
+          "hit_ci95": [
+            0.6305833524471808,
+            1.0
+          ],
+          "median_delay_s": 1.5999999999999996
+        },
+        "inlet2": {
+          "hit": 10,
+          "carry_in": 0,
+          "miss": 1,
+          "trials": 11,
+          "hit_ci95": [
+            0.5872200830116173,
+            0.9977010277861857
+          ],
+          "median_delay_s": 2.1999999999999997
+        },
+        "outlet1": {
+          "hit": 9,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 9,
+          "hit_ci95": [
+            0.6637328831200572,
+            1.0
+          ],
+          "median_delay_s": 2.4000000000000004
+        },
+        "outlet2": {
+          "hit": 0,
+          "carry_in": 0,
+          "miss": 8,
+          "trials": 8,
+          "hit_ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "median_delay_s": NaN
+        },
+        "finger 1": {
+          "hit": 17,
+          "carry_in": 0,
+          "miss": 0,
+          "trials": 17,
+          "hit_ci95": [
+            0.8049356770309068,
+            1.0
+          ],
+          "median_delay_s": 2.0
+        },
+        "finger 2": {
+          "hit": 10,
+          "carry_in": 0,
+          "miss": 9,
+          "trials": 19,
+          "hit_ci95": [
+            0.28864324791699886,
+            0.7555253105338039
+          ],
+          "median_delay_s": 2.1999999999999997
+        }
+      },
+      "nuisance": {
+        "sham_inlet": {
+          "nuisance": 5,
+          "carry_in": 0,
+          "quiet": 2
+        },
+        "sham_outlet": {
+          "nuisance": 0,
+          "carry_in": 0,
+          "quiet": 7
+        },
+        "door": {
+          "nuisance": 2,
+          "carry_in": 0,
+          "quiet": 0
+        },
+        "sham (both)": {
+          "nuisance": 5,
+          "carry_in": 0,
+          "quiet": 9
+        },
+        "sham + door": {
+          "nuisance": 7,
+          "carry_in": 0,
+          "quiet": 9
+        }
+      },
+      "c_per_fold": {
+        "S2": 6.1925,
+        "S4": 10.6801,
+        "S5": 9.9045,
+        "S6": 7.7782
+      }
+    }
+  },
+  "gate": {
+    "chosen": "level + pump_like",
+    "oof_confusion": {
+      "level only": {
+        "S1": {
+          "off_gated": 0,
+          "off_windows": 0,
+          "running_gated": 1,
+          "running_windows": 852
+        },
+        "S2": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 0,
+          "running_windows": 852
+        },
+        "S3": {
+          "off_gated": 0,
+          "off_windows": 0,
+          "running_gated": 2,
+          "running_windows": 776
+        },
+        "S4": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 0,
+          "running_windows": 1210
+        },
+        "S5": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 0,
+          "running_windows": 2572
+        },
+        "S6": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 2,
+          "running_windows": 2062
+        },
+        "all": {
+          "off_gated": 72,
+          "off_windows": 72,
+          "running_gated": 5,
+          "running_windows": 8324
+        }
+      },
+      "level + pump_like": {
+        "S1": {
+          "off_gated": 0,
+          "off_windows": 0,
+          "running_gated": 0,
+          "running_windows": 852
+        },
+        "S2": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 0,
+          "running_windows": 852
+        },
+        "S3": {
+          "off_gated": 0,
+          "off_windows": 0,
+          "running_gated": 0,
+          "running_windows": 776
+        },
+        "S4": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 0,
+          "running_windows": 1210
+        },
+        "S5": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 0,
+          "running_windows": 2572
+        },
+        "S6": {
+          "off_gated": 18,
+          "off_windows": 18,
+          "running_gated": 0,
+          "running_windows": 2062
+        },
+        "all": {
+          "off_gated": 72,
+          "off_windows": 72,
+          "running_gated": 0,
+          "running_windows": 8324
+        }
+      }
+    },
+    "max_gate_score_running": 0.048958721935684395,
+    "min_gate_score_off": 0.9994299555793444,
+    "inlet1_max_gate_score": 0.048958721935684395
+  },
+  "ecal": {
+    "base": "E2",
+    "scorer": "Ecal_E2",
+    "reference": "E2_4sess"
+  },
+  "runtime": {
+    "E1_s": 2.4744629859924316,
+    "E2_s": 2.492656707763672,
+    "E3_s": 2.5570480823516846,
+    "Ecal_E2_s": 0.8819830417633057,
+    "E2_4sess_s": 0.8858768939971924
+  }
+}

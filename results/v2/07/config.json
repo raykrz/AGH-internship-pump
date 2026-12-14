@@ -1,0 +1,76 @@
+{
+  "notebook": "07_supervised_models",
+  "seed": 42,
+  "target_fp": 0.01,
+  "data": [
+    "features/windows_train.npz",
+    "features/windows_train.csv",
+    "dataset/metadata.csv (split == train rows only)"
+  ],
+  "folds": "outer LOSO from results/v2/05/folds.csv; inner LOSO over the 5 outer-training sessions",
+  "classes": {
+    "nothing": [
+      "off"
+    ],
+    "normal": [
+      "normal",
+      "sham",
+      "distractor"
+    ],
+    "blocked": [
+      "anomaly"
+    ],
+    "not trained": [
+      "ignore"
+    ]
+  },
+  "weights": "each clip equal total weight within its class, classes equal total weight, mean 1 (sv.trial_weights), per fit",
+  "fit_rows": {
+    "E4/E5/E6": "every non-ignore window of the fit's sessions",
+    "*_no_outlet2": "same minus target == anomaly windows of outlet2 clips"
+  },
+  "normal_rows_for_median_and_calibration": "target == normal windows (as in 05)",
+  "model": {
+    "E4/E5": "StandardScaler + LogisticRegression(alpha=1/C, l1_ratio=0, lbfgs, max_iter=5000, tol=1e-6)",
+    "E6": "StandardScaler + MLPClassifier((32, 16), alpha=1/C, lbfgs, max_iter=2000, seed 42, no early stopping) -- not run"
+  },
+  "features": {
+    "E4": "features.meanstd (80)",
+    "E5": "features.shape_level (82)",
+    "E6": "same as E4"
+  },
+  "C_selection": {
+    "grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "how": "inside every fit: LOSO over the fit's own sessions, lowest weighted OOF log-loss, ties -> smaller C"
+  },
+  "score": "P(blocked) / (1 - P(blocked))",
+  "gate": "P(nothing) > 0.5",
+  "threshold_rule": "threshold = c * median(own training-normal scores); c = smallest inner ratio with at most floor(target_fp * N) ratios strictly above (calib.nested_fold, fit_mask = fit rows)",
+  "threshold_rule_check": "keep P(blocked) if every fit's training-normal median >= 1e-3 and every outer threshold < 1, else odds",
+  "decision": "score > threshold",
+  "E6_rule": "run if, for the better of E4/E5 by mean inner OOF log-loss: train bal acc < 0.95 or train - inner OOF bal acc > 0.05 or inner OOF AUC < 0.95 (blocked vs normal class, outlet2 excluded)",
+  "events": {
+    "k": 2,
+    "n": 3,
+    "release": null,
+    "zone_offsets": [
+      0.5,
+      0.5
+    ],
+    "fa_exclusion": [
+      0.0,
+      2.0
+    ],
+    "hop_s": 0.5,
+    "gate": [
+      "none",
+      "own (P(nothing) > 0.5)"
+    ]
+  }
+}

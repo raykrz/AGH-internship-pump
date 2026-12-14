@@ -1,0 +1,390 @@
+{
+  "run": "DRY RUN: train windows, in-sample, meaningless as a result (plumbing check only)",
+  "dry_run": true,
+  "authorised_by_owner": false,
+  "split": "train",
+  "detector": {
+    "scorer": "E1",
+    "threshold": 710.7983221903348,
+    "c": 9.96039016653294,
+    "target_fp": 0.002,
+    "rule": {
+      "name": "4 consecutive",
+      "k": 4,
+      "n": 4,
+      "release_m": null
+    }
+  },
+  "blockage": {
+    "blockage excl outlet2": {
+      "hit": {
+        "count": 32,
+        "denom": 33.0,
+        "value": 0.9696969696969697,
+        "ci_lo": 0.8424060277275032,
+        "ci_hi": 0.9992330879249519
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 33.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.10576281007457927
+      },
+      "miss": {
+        "count": 1,
+        "denom": 33.0,
+        "value": 0.030303030303030304,
+        "ci_lo": 0.0007669120750481093,
+        "ci_hi": 0.15759397227249683
+      }
+    },
+    "inlet1": {
+      "hit": {
+        "count": 11,
+        "denom": 11.0,
+        "value": 1.0,
+        "ci_lo": 0.7150858470818456,
+        "ci_hi": 1.0
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "miss": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      }
+    },
+    "inlet2": {
+      "hit": {
+        "count": 10,
+        "denom": 11.0,
+        "value": 0.9090909090909091,
+        "ci_lo": 0.5872200830116173,
+        "ci_hi": 0.9977010277861857
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "miss": {
+        "count": 1,
+        "denom": 11.0,
+        "value": 0.09090909090909091,
+        "ci_lo": 0.002298972213814269,
+        "ci_hi": 0.4127799169883827
+      }
+    },
+    "outlet1": {
+      "hit": {
+        "count": 11,
+        "denom": 11.0,
+        "value": 1.0,
+        "ci_lo": 0.7150858470818456,
+        "ci_hi": 1.0
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "miss": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      }
+    },
+    "finger 1 (inlet1 + outlet1)": {
+      "hit": {
+        "count": 22,
+        "denom": 22.0,
+        "value": 1.0,
+        "ci_lo": 0.8456274871844255,
+        "ci_hi": 1.0
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 22.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.15437251281557457
+      },
+      "miss": {
+        "count": 0,
+        "denom": 22.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.15437251281557457
+      }
+    },
+    "finger 2 excl outlet2 (inlet2)": {
+      "hit": {
+        "count": 10,
+        "denom": 11.0,
+        "value": 0.9090909090909091,
+        "ci_lo": 0.5872200830116173,
+        "ci_hi": 0.9977010277861857
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "miss": {
+        "count": 1,
+        "denom": 11.0,
+        "value": 0.09090909090909091,
+        "ci_lo": 0.002298972213814269,
+        "ci_hi": 0.4127799169883827
+      }
+    },
+    "outlet2 (separately)": {
+      "hit": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "miss": {
+        "count": 11,
+        "denom": 11.0,
+        "value": 1.0,
+        "ci_lo": 0.7150858470818456,
+        "ci_hi": 1.0
+      }
+    },
+    "all blockage incl outlet2": {
+      "hit": {
+        "count": 32,
+        "denom": 44.0,
+        "value": 0.7272727272727273,
+        "ci_lo": 0.5721035875444995,
+        "ci_hi": 0.8504231562346919
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 44.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.08041993976357587
+      },
+      "miss": {
+        "count": 12,
+        "denom": 44.0,
+        "value": 0.2727272727272727,
+        "ci_lo": 0.1495768437653081,
+        "ci_hi": 0.4278964124555005
+      }
+    }
+  },
+  "nuisance": {
+    "sham_inlet": {
+      "nuisance": {
+        "count": 1,
+        "denom": 11.0,
+        "value": 0.09090909090909091,
+        "ci_lo": 0.002298972213814269,
+        "ci_hi": 0.4127799169883827
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "quiet": {
+        "count": 10,
+        "denom": 11.0,
+        "value": 0.9090909090909091,
+        "ci_lo": 0.5872200830116173,
+        "ci_hi": 0.9977010277861857
+      }
+    },
+    "sham_outlet": {
+      "nuisance": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 11.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.28491415291815436
+      },
+      "quiet": {
+        "count": 11,
+        "denom": 11.0,
+        "value": 1.0,
+        "ci_lo": 0.7150858470818456,
+        "ci_hi": 1.0
+      }
+    },
+    "sham (both)": {
+      "nuisance": {
+        "count": 1,
+        "denom": 22.0,
+        "value": 0.045454545454545456,
+        "ci_lo": 0.0011501475265735762,
+        "ci_hi": 0.22844439766763341
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 22.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.15437251281557457
+      },
+      "quiet": {
+        "count": 21,
+        "denom": 22.0,
+        "value": 0.9545454545454546,
+        "ci_lo": 0.7715556023323666,
+        "ci_hi": 0.9988498524734264
+      }
+    },
+    "door": {
+      "nuisance": {
+        "count": 2,
+        "denom": 4.0,
+        "value": 0.5,
+        "ci_lo": 0.067585986488543,
+        "ci_hi": 0.932414013511457
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 4.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.6023646356164746
+      },
+      "quiet": {
+        "count": 2,
+        "denom": 4.0,
+        "value": 0.5,
+        "ci_lo": 0.067585986488543,
+        "ci_hi": 0.932414013511457
+      }
+    },
+    "sham + door": {
+      "nuisance": {
+        "count": 3,
+        "denom": 26.0,
+        "value": 0.11538461538461539,
+        "ci_lo": 0.024458075317962225,
+        "ci_hi": 0.3015404001075678
+      },
+      "carry_in": {
+        "count": 0,
+        "denom": 26.0,
+        "value": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.1322746044977541
+      },
+      "quiet": {
+        "count": 23,
+        "denom": 26.0,
+        "value": 0.8846153846153846,
+        "ci_lo": 0.6984595998924322,
+        "ci_hi": 0.9755419246820378
+      }
+    }
+  },
+  "false_alarms": {
+    "normal clips": {
+      "count": 0,
+      "denom": 0.7866666666666666,
+      "value": 0.0,
+      "ci_lo": null,
+      "ci_hi": 3.808134246043208
+    },
+    "off clips": {
+      "count": 0,
+      "denom": 0.01,
+      "value": 0.0,
+      "ci_lo": null,
+      "ci_hi": 299.573227355399
+    },
+    "normal + off clips": {
+      "count": 0,
+      "denom": 0.7966666666666666,
+      "value": 0.0,
+      "ci_lo": null,
+      "ci_hi": 3.7603333977665145
+    },
+    "trial clips (outside cue)": {
+      "count": 0,
+      "denom": 0.21208333333333335,
+      "value": 0.0,
+      "ci_lo": null,
+      "ci_hi": 14.125260228938263
+    }
+  },
+  "delay_s": [
+    {
+      "group": "blockage excl outlet2",
+      "hits": 32,
+      "median s": 3.25,
+      "P90 s": 3.79,
+      "min s": 2.0999999999999996,
+      "max s": 5.0
+    },
+    {
+      "group": "outlet2",
+      "hits": 0,
+      "median s": NaN,
+      "P90 s": NaN,
+      "min s": NaN,
+      "max s": NaN
+    }
+  ],
+  "goals": [
+    {
+      "goal": "\u2264 1 false alarm per hour (normal + off clips)",
+      "result": "0.00 / h (0 in 0.80 h; 95 % upper 3.8)",
+      "met": true,
+      "bound within goal": false
+    },
+    {
+      "goal": "\u2265 95 % hits, blockage excl outlet2",
+      "result": "97.0% (32/33; 95 % CI 84.2%\u201399.9%)",
+      "met": true,
+      "bound within goal": false
+    },
+    {
+      "goal": "\u2264 5 % sham + door nuisance alarms",
+      "result": "11.5% (3/26; 95 % CI 2.4%\u201330.2%)",
+      "met": false,
+      "bound within goal": false
+    }
+  ],
+  "iteration_1_note": "iteration 1's 18/19 used the old, more generous hit definition; not the same measure"
+}

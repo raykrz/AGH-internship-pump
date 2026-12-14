@@ -1,0 +1,52 @@
+{
+  "notebook": "05_grouped_validation",
+  "seed": 42,
+  "target_fp": 0.01,
+  "data": [
+    "features/windows_train.npz",
+    "features/windows_train.csv",
+    "dataset/metadata.csv (split == train rows only)"
+  ],
+  "folds": "outer LOSO over sessions S1-S6; inner LOSO over the 5 outer-training sessions",
+  "fit_rows": "target == normal windows of the fit's sessions",
+  "calibration_rows": "target == normal windows of the inner held-out session",
+  "threshold_rule": "threshold = c * median(own training-normal scores); c = smallest inner ratio with at most floor(target_fp * N) ratios strictly above",
+  "decision": "score > threshold",
+  "E0": {
+    "model": "frame_ae (notebook 03 architecture)",
+    "params": 3184,
+    "epochs": 100,
+    "batch_size": 64,
+    "optimizer": "Adam(0.001)",
+    "loss": "mse",
+    "early_stopping": null,
+    "normalisation": "per-mel mean/std over all frames of the fit's training-normal windows",
+    "score": "mean over 61x40 of (model(x_norm) - x_norm)^2"
+  },
+  "E1": {
+    "model": "sklearn LedoitWolf",
+    "features": "concat(mean over time, std over time (ddof=0)) of raw dB window -> 80",
+    "score": "squared Mahalanobis distance with the Ledoit-Wolf precision"
+  },
+  "events": {
+    "k": 2,
+    "n": 3,
+    "release": null,
+    "zone_offsets": [
+      0.5,
+      0.5
+    ],
+    "fa_exclusion": [
+      0.0,
+      2.0
+    ],
+    "hop_s": 0.5,
+    "gate": null
+  },
+  "runtime": {
+    "E1_s": 2.2280547618865967,
+    "E0_s": 522.2552461624146,
+    "E0_fits": 36,
+    "E0_s_per_fit": 14.290728032588959
+  }
+}

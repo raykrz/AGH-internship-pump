@@ -1,0 +1,16 @@
+,E2_4sess,Ecal_E2
+normal FP all,0.2% (10/5770),0.1% (8/5770)
+normal FP S2,0.9% (6/674),0.6% (4/674)
+normal FP S4,0.0% (0/1084),0.0% (0/1084)
+normal FP S5,0.0% (1/2254),0.0% (1/2254)
+normal FP S6,0.2% (3/1758),0.2% (3/1758)
+FA/h normal clips,3.1 [≤10] (2 in 0.66 h),3.1 [≤10] (2 in 0.66 h)
+FA/h off clips,400.0 [≤915] (4 in 0.01 h),400.0 [≤915] (4 in 0.01 h)
+FA/h normal+off,9.0 [≤18] (6 in 0.67 h),9.0 [≤18] (6 in 0.67 h)
+FA/h trial clips outside cue,12.7 [≤40] (2 in 0.16 h),0.0 [≤19] (0 in 0.16 h)
+hit/carry/miss excl outlet2,27 / 0 / 1 of 28,26 / 0 / 2 of 28
+outlet2 hit/carry/miss,0 / 0 / 8 of 8,2 / 0 / 6 of 8
+inlet1 hit/carry/miss,8 / 0 / 0 of 8,8 / 0 / 0 of 8
+sham nuisance/carry/quiet,5 / 0 / 9 of 14,3 / 0 / 11 of 14
+door nuisance/carry/quiet,2 / 0 / 0 of 2,2 / 0 / 0 of 2
+median delay s (excl outlet2),2.0999999999999996,2.0999999999999996

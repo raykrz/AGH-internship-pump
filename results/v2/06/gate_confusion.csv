@@ -1,0 +1,15 @@
+session,off gated,running gated,off windows,running windows,off windows gated,running windows gated,gate
+S1,0,1,0,852,– (no off clip),1/852,level only
+S2,18,0,18,852,18/18,0/852,level only
+S3,0,2,0,776,– (no off clip),2/776,level only
+S4,18,0,18,1210,18/18,0/1210,level only
+S5,18,0,18,2572,18/18,0/2572,level only
+S6,18,2,18,2062,18/18,2/2062,level only
+all,72,5,72,8324,72/72,5/8324,level only
+S1,0,0,0,852,– (no off clip),0/852,level + pump_like
+S2,18,0,18,852,18/18,0/852,level + pump_like
+S3,0,0,0,776,– (no off clip),0/776,level + pump_like
+S4,18,0,18,1210,18/18,0/1210,level + pump_like
+S5,18,0,18,2572,18/18,0/2572,level + pump_like
+S6,18,0,18,2062,18/18,0/2062,level + pump_like
+all,72,0,72,8324,72/72,0/8324,level + pump_like

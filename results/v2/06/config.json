@@ -1,0 +1,81 @@
+{
+  "notebook": "06_features_calibration",
+  "seed": 42,
+  "target_fp": 0.01,
+  "data": [
+    "features/windows_train.npz",
+    "features/windows_train.csv",
+    "dataset/metadata.csv (split == train rows only)",
+    "results/v2/05/folds.csv",
+    "results/v2/05/oof_window_scores.csv (E1)",
+    "results/v2/05/config.json"
+  ],
+  "folds": "outer folds of results/v2/05/folds.csv (LOSO S1-S6); inner LOSO over the outer-training sessions",
+  "fit_rows": "target == normal windows of the fit's sessions",
+  "calibration_rows": "target == normal windows of the inner held-out session",
+  "threshold_rule": "threshold = c * median(own training-normal scores); c = smallest inner ratio with at most floor(target_fp * N) ratios strictly above",
+  "decision": "score > threshold",
+  "scorer": "sklearn LedoitWolf, squared Mahalanobis distance (as E1 in notebook 05)",
+  "E2": {
+    "features": "pumpdet.features.shape_meanstd (80)"
+  },
+  "E3": {
+    "features": "pumpdet.features.shape_level (82)"
+  },
+  "E_cal": {
+    "base": "E2",
+    "scorer_id": "Ecal_E2",
+    "sessions": [
+      "S2",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "reference": "per-band mean over all frames of the session's off-clip windows (v1 log-mel dB), subtracted from every frame of the session before the features",
+    "base_rule": "most hits excl outlet2, then fewest normal-clip FA, then fewest sham+door nuisance, then simplest (E1, E2, E3); ungated",
+    "folds": "outer LOSO over S2/S4/S5/S6, inner LOSO over the remaining 3",
+    "uncalibrated_reference": "E2_4sess"
+  },
+  "gate": {
+    "module": "pumpdet.gate",
+    "chosen": "level + pump_like",
+    "features": [
+      "level",
+      "pump_like"
+    ],
+    "model": "LogisticRegression(class_weight='balanced'), default L2, standardised inputs",
+    "label": "True (pump not running) = window of an off clip; every other window = pump running",
+    "threshold": 0.5,
+    "oof": "fitted on the outer-training sessions of each 05 fold",
+    "all_train_params": "gate_params_all_train.json"
+  },
+  "gain_check": {
+    "before": "frames with t <= cue_on - 0.5",
+    "during": "frames in [cue_on + 1.5, cue_off]",
+    "door_dip": "1-s stretch with the lowest mean frame level inside [cue_on, cue_off + 2]",
+    "no_change_reference": "normal clip frames [10, 11) s vs [0.5, 5) s",
+    "pump_stopped_reference": "off clip mean - normal clips mean, same session"
+  },
+  "events": {
+    "k": 2,
+    "n": 3,
+    "release": null,
+    "zone_offsets": [
+      0.5,
+      0.5
+    ],
+    "fa_exclusion": [
+      0.0,
+      2.0
+    ],
+    "hop_s": 0.5,
+    "gate": "none and oof gate (gate_oof.csv)"
+  },
+  "runtime": {
+    "E1_s": 2.4744629859924316,
+    "E2_s": 2.492656707763672,
+    "E3_s": 2.5570480823516846,
+    "Ecal_E2_s": 0.8819830417633057,
+    "E2_4sess_s": 0.8858768939971924
+  }
+}

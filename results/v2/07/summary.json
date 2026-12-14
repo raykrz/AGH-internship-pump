@@ -1,0 +1,1862 @@
+{
+  "note": "development estimates: train split, outer leave-one-session-out, 2-of-3; 'own' gate = P(nothing) > 0.5",
+  "score": "P(blocked) / (1 - P(blocked))",
+  "threshold_rule_check_passed": false,
+  "threshold_rule_check": [
+    {
+      "scorer": "E4",
+      "fits": 36,
+      "min normal median": 0.012520741085871617,
+      "max normal median": 0.13155140404934318,
+      "c min": 11.14677706559548,
+      "c max": 80.77248576944157,
+      "threshold min": 0.1987709463366243,
+      "threshold max": 1.2111816565741864
+    },
+    {
+      "scorer": "E5",
+      "fits": 36,
+      "min normal median": 0.011394357812297206,
+      "max normal median": 0.11359090169316813,
+      "c min": 15.706144092217231,
+      "c max": 318.7101063818632,
+      "threshold min": 0.237072580021129,
+      "threshold max": 10.935212816201762
+    }
+  ],
+  "underfit": {
+    "better_of_E4_E5": "E4",
+    "mean_diagnostics": {
+      "E4": {
+        "train_bal_acc": 0.995,
+        "inner_oof_bal_acc": 0.977,
+        "inner_oof_auc": 0.9977,
+        "inner_oof_logloss": 0.137
+      },
+      "E5": {
+        "train_bal_acc": 0.9947,
+        "inner_oof_bal_acc": 0.976,
+        "inner_oof_auc": 0.9974,
+        "inner_oof_logloss": 0.1635
+      }
+    },
+    "tests": {
+      "train_bal_acc < 0.95": false,
+      "train - inner_oof bal_acc > 0.05": false,
+      "inner_oof_auc < 0.95": false
+    },
+    "E6_run": false
+  },
+  "E4": {
+    "C_per_fold": {
+      "S1": 0.01,
+      "S2": 0.01,
+      "S3": 0.01,
+      "S4": 0.01,
+      "S5": 0.01,
+      "S6": 0.01
+    },
+    "C_counts_all_fits": {
+      "0.001": 6,
+      "0.01": 30
+    },
+    "c_per_fold": {
+      "S1": 65.5559,
+      "S2": 60.2269,
+      "S3": 80.7725,
+      "S4": 13.7565,
+      "S5": 11.1468,
+      "S6": 18.8211
+    },
+    "threshold_per_fold": {
+      "S1": 0.89855,
+      "S2": 0.84333,
+      "S3": 1.21118,
+      "S4": 0.22939,
+      "S5": 0.19877,
+      "S6": 0.33228
+    },
+    "train_median_per_fold": {
+      "S1": 0.013707,
+      "S2": 0.014002,
+      "S3": 0.014995,
+      "S4": 0.016675,
+      "S5": 0.017832,
+      "S6": 0.017655
+    },
+    "window_fp_normal": {
+      "above": 455,
+      "windows": 7077,
+      "rate": 0.06429277942631058
+    },
+    "gate_rate": {
+      "normal": 0.0,
+      "normal (normal clips only)": 0.0,
+      "anomaly inlet1": 0.0,
+      "anomaly inlet2": 0.0,
+      "anomaly outlet1": 0.0,
+      "anomaly outlet2": 0.0,
+      "sham": 0.0,
+      "door": 0.0,
+      "off": 1.0
+    },
+    "auc": {
+      "inlet blocked vs sham_inlet": 0.9350649350649352,
+      "outlet blocked vs sham_outlet": 0.819759573282382,
+      "outlet1 vs sham_outlet": 0.9955696202531645,
+      "outlet2 vs sham_outlet": 0.6417240826790579,
+      "blocked (all) vs door": 0.905985686402082,
+      "blocked excl outlet2 vs normal": 0.9997144382503755
+    },
+    "events": {
+      "none": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 27,
+            "carry_in": 6,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.6453994405497312,
+              0.93021211633369
+            ],
+            "median_delay_s": 1.7999999999999998
+          },
+          "inlet1": {
+            "hit": 8,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.3902574404275788,
+              0.9397822658270933
+            ],
+            "median_delay_s": 1.5999999999999996
+          },
+          "inlet2": {
+            "hit": 8,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.3902574404275788,
+              0.9397822658270933
+            ],
+            "median_delay_s": 1.9
+          },
+          "outlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 19,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.6508779027425919,
+              0.9709441488712534
+            ],
+            "median_delay_s": 1.7999999999999998
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 8,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.3902574404275788,
+              0.9397822658270933
+            ],
+            "median_delay_s": 1.9
+          },
+          "inlet port": {
+            "hit": 16,
+            "carry_in": 6,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.49777879873365116,
+              0.892710751629603
+            ],
+            "median_delay_s": 1.6999999999999997
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet2 (separately)": {
+            "hit": 6,
+            "carry_in": 3,
+            "miss": 2,
+            "trials": 11,
+            "hit_ci95": [
+              0.23379359765934518,
+              0.8325119059362929
+            ],
+            "median_delay_s": 2.8000000000000003
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 6,
+            "carry_in": 1,
+            "quiet": 4
+          },
+          "sham_outlet": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "door": {
+            "nuisance": 2,
+            "carry_in": 0,
+            "quiet": 2
+          },
+          "sham (both)": {
+            "nuisance": 13,
+            "carry_in": 1,
+            "quiet": 8
+          },
+          "sham + door": {
+            "nuisance": 15,
+            "carry_in": 1,
+            "quiet": 10
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 68,
+            "hours": 0.7866666666666666,
+            "per_h": 86.4406779661017,
+            "upper95_per_h": 105.77243577271025
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 68,
+            "hours": 0.7966666666666666,
+            "per_h": 85.35564853556485,
+            "upper95_per_h": 104.44474829439172
+          },
+          "trial clips (outside cue)": {
+            "episodes": 28,
+            "hours": 0.21208333333333335,
+            "per_h": 132.02357563850686,
+            "upper95_per_h": 181.00857325594063
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "1 / 0 / 0 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "1 / 0 / 0 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "8 / 1 / 0 of 9",
+            "outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "fa_per_h_normal_plus_off": "91 [\u2264128] (24 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "5 / 5 / 0 of 10",
+            "outlet2_hit_carry_miss": "0 / 3 / 0 of 3",
+            "fa_per_h_normal_plus_off": "221 [\u2264284] (44 in 0.20 h)"
+          }
+        }
+      },
+      "own": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 27,
+            "carry_in": 6,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.6453994405497312,
+              0.93021211633369
+            ],
+            "median_delay_s": 1.7999999999999998
+          },
+          "inlet1": {
+            "hit": 8,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.3902574404275788,
+              0.9397822658270933
+            ],
+            "median_delay_s": 1.5999999999999996
+          },
+          "inlet2": {
+            "hit": 8,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.3902574404275788,
+              0.9397822658270933
+            ],
+            "median_delay_s": 1.9
+          },
+          "outlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 19,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.6508779027425919,
+              0.9709441488712534
+            ],
+            "median_delay_s": 1.7999999999999998
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 8,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.3902574404275788,
+              0.9397822658270933
+            ],
+            "median_delay_s": 1.9
+          },
+          "inlet port": {
+            "hit": 16,
+            "carry_in": 6,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.49777879873365116,
+              0.892710751629603
+            ],
+            "median_delay_s": 1.6999999999999997
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet2 (separately)": {
+            "hit": 6,
+            "carry_in": 3,
+            "miss": 2,
+            "trials": 11,
+            "hit_ci95": [
+              0.23379359765934518,
+              0.8325119059362929
+            ],
+            "median_delay_s": 2.8000000000000003
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 6,
+            "carry_in": 1,
+            "quiet": 4
+          },
+          "sham_outlet": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "door": {
+            "nuisance": 2,
+            "carry_in": 0,
+            "quiet": 2
+          },
+          "sham (both)": {
+            "nuisance": 13,
+            "carry_in": 1,
+            "quiet": 8
+          },
+          "sham + door": {
+            "nuisance": 15,
+            "carry_in": 1,
+            "quiet": 10
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 68,
+            "hours": 0.7866666666666666,
+            "per_h": 86.4406779661017,
+            "upper95_per_h": 105.77243577271025
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 68,
+            "hours": 0.7966666666666666,
+            "per_h": 85.35564853556485,
+            "upper95_per_h": 104.44474829439172
+          },
+          "trial clips (outside cue)": {
+            "episodes": 28,
+            "hours": 0.21208333333333335,
+            "per_h": 132.02357563850686,
+            "upper95_per_h": 181.00857325594063
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "1 / 0 / 0 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "1 / 0 / 0 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "8 / 1 / 0 of 9",
+            "outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "fa_per_h_normal_plus_off": "91 [\u2264128] (24 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "5 / 5 / 0 of 10",
+            "outlet2_hit_carry_miss": "0 / 3 / 0 of 3",
+            "fa_per_h_normal_plus_off": "221 [\u2264284] (44 in 0.20 h)"
+          }
+        }
+      }
+    }
+  },
+  "E5": {
+    "C_per_fold": {
+      "S1": 0.01,
+      "S2": 0.001,
+      "S3": 0.01,
+      "S4": 0.01,
+      "S5": 0.001,
+      "S6": 0.01
+    },
+    "C_counts_all_fits": {
+      "0.001": 14,
+      "0.01": 22
+    },
+    "c_per_fold": {
+      "S1": 115.3187,
+      "S2": 144.1055,
+      "S3": 15.7061,
+      "S4": 318.7101,
+      "S5": 35.7875,
+      "S6": 23.2289
+    },
+    "threshold_per_fold": {
+      "S1": 1.4754,
+      "S2": 10.93521,
+      "S3": 0.23707,
+      "S4": 5.15812,
+      "S5": 3.51955,
+      "S6": 0.32474
+    },
+    "train_median_per_fold": {
+      "S1": 0.012794,
+      "S2": 0.075883,
+      "S3": 0.015094,
+      "S4": 0.016184,
+      "S5": 0.098346,
+      "S6": 0.01398
+    },
+    "window_fp_normal": {
+      "above": 427,
+      "windows": 7077,
+      "rate": 0.06033630069238378
+    },
+    "gate_rate": {
+      "normal": 0.0,
+      "normal (normal clips only)": 0.0,
+      "anomaly inlet1": 0.0,
+      "anomaly inlet2": 0.0,
+      "anomaly outlet1": 0.0,
+      "anomaly outlet2": 0.0,
+      "sham": 0.0,
+      "door": 0.0,
+      "off": 1.0
+    },
+    "auc": {
+      "inlet blocked vs sham_inlet": 0.8515069835824552,
+      "outlet blocked vs sham_outlet": 0.7862431335084786,
+      "outlet1 vs sham_outlet": 0.9420886075949367,
+      "outlet2 vs sham_outlet": 0.6284249319019388,
+      "blocked (all) vs door": 0.8485144220342659,
+      "blocked excl outlet2 vs normal": 0.9852258746141517
+    },
+    "events": {
+      "none": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 32,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.8424060277275032,
+              0.9992330879249519
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "inlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "inlet2": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 2.0
+          },
+          "outlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 22,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.8456274871844255,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 2.0
+          },
+          "inlet port": {
+            "hit": 21,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.7715556023323666,
+              0.9988498524734264
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet2 (separately)": {
+            "hit": 6,
+            "carry_in": 1,
+            "miss": 4,
+            "trials": 11,
+            "hit_ci95": [
+              0.23379359765934518,
+              0.8325119059362929
+            ],
+            "median_delay_s": 2.85
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 5,
+            "carry_in": 0,
+            "quiet": 6
+          },
+          "sham_outlet": {
+            "nuisance": 3,
+            "carry_in": 0,
+            "quiet": 8
+          },
+          "door": {
+            "nuisance": 3,
+            "carry_in": 0,
+            "quiet": 1
+          },
+          "sham (both)": {
+            "nuisance": 8,
+            "carry_in": 0,
+            "quiet": 14
+          },
+          "sham + door": {
+            "nuisance": 11,
+            "carry_in": 0,
+            "quiet": 15
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 70,
+            "hours": 0.7866666666666666,
+            "per_h": 88.98305084745763,
+            "upper95_per_h": 108.56516802438237
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 70,
+            "hours": 0.7966666666666666,
+            "per_h": 87.86610878661088,
+            "upper95_per_h": 107.20242532951565
+          },
+          "trial clips (outside cue)": {
+            "episodes": 10,
+            "hours": 0.21208333333333335,
+            "per_h": 47.151277013752456,
+            "upper95_per_h": 79.97902979515239
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "1 / 0 / 0 of 1",
+            "fa_per_h_normal_plus_off": "153 [\u2264259] (10 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "9 / 0 / 0 of 9",
+            "outlet2_hit_carry_miss": "2 / 0 / 1 of 3",
+            "fa_per_h_normal_plus_off": "0 [\u226411] (0 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "9 / 1 / 0 of 10",
+            "outlet2_hit_carry_miss": "2 / 1 / 0 of 3",
+            "fa_per_h_normal_plus_off": "301 [\u2264374] (60 in 0.20 h)"
+          }
+        }
+      },
+      "own": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 32,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.8424060277275032,
+              0.9992330879249519
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "inlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "inlet2": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 2.0
+          },
+          "outlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 22,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.8456274871844255,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 2.0
+          },
+          "inlet port": {
+            "hit": 21,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.7715556023323666,
+              0.9988498524734264
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet2 (separately)": {
+            "hit": 6,
+            "carry_in": 1,
+            "miss": 4,
+            "trials": 11,
+            "hit_ci95": [
+              0.23379359765934518,
+              0.8325119059362929
+            ],
+            "median_delay_s": 2.85
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 5,
+            "carry_in": 0,
+            "quiet": 6
+          },
+          "sham_outlet": {
+            "nuisance": 3,
+            "carry_in": 0,
+            "quiet": 8
+          },
+          "door": {
+            "nuisance": 3,
+            "carry_in": 0,
+            "quiet": 1
+          },
+          "sham (both)": {
+            "nuisance": 8,
+            "carry_in": 0,
+            "quiet": 14
+          },
+          "sham + door": {
+            "nuisance": 11,
+            "carry_in": 0,
+            "quiet": 15
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 70,
+            "hours": 0.7866666666666666,
+            "per_h": 88.98305084745763,
+            "upper95_per_h": 108.56516802438237
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 70,
+            "hours": 0.7966666666666666,
+            "per_h": 87.86610878661088,
+            "upper95_per_h": 107.20242532951565
+          },
+          "trial clips (outside cue)": {
+            "episodes": 10,
+            "hours": 0.21208333333333335,
+            "per_h": 47.151277013752456,
+            "upper95_per_h": 79.97902979515239
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "1 / 0 / 0 of 1",
+            "fa_per_h_normal_plus_off": "153 [\u2264259] (10 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "9 / 0 / 0 of 9",
+            "outlet2_hit_carry_miss": "2 / 0 / 1 of 3",
+            "fa_per_h_normal_plus_off": "0 [\u226411] (0 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "9 / 1 / 0 of 10",
+            "outlet2_hit_carry_miss": "2 / 1 / 0 of 3",
+            "fa_per_h_normal_plus_off": "301 [\u2264374] (60 in 0.20 h)"
+          }
+        }
+      }
+    }
+  },
+  "E4_no_outlet2": {
+    "C_per_fold": {
+      "S1": 1.0,
+      "S2": 1.0,
+      "S3": 10.0,
+      "S4": 1.0,
+      "S5": 0.1,
+      "S6": 1.0
+    },
+    "C_counts_all_fits": {
+      "0.01": 2,
+      "0.1": 11,
+      "1.0": 18,
+      "10.0": 5
+    },
+    "c_per_fold": {
+      "S1": 544.9365,
+      "S2": 491.5903,
+      "S3": 1084.9355,
+      "S4": 376.5284,
+      "S5": 62.1239,
+      "S6": 113.71
+    },
+    "threshold_per_fold": {
+      "S1": 0.00418,
+      "S2": 0.00299,
+      "S3": 0.00023,
+      "S4": 0.00563,
+      "S5": 0.028,
+      "S6": 0.0007
+    },
+    "train_median_per_fold": {
+      "S1": 8e-06,
+      "S2": 6e-06,
+      "S3": 0.0,
+      "S4": 1.5e-05,
+      "S5": 0.000451,
+      "S6": 6e-06
+    },
+    "window_fp_normal": {
+      "above": 270,
+      "windows": 7077,
+      "rate": 0.03815175922000848
+    },
+    "gate_rate": {
+      "normal": 0.0,
+      "normal (normal clips only)": 0.0,
+      "anomaly inlet1": 0.0,
+      "anomaly inlet2": 0.0,
+      "anomaly outlet1": 0.0,
+      "anomaly outlet2": 0.0,
+      "sham": 0.0,
+      "door": 0.034482758620689655,
+      "off": 1.0
+    },
+    "auc": {
+      "inlet blocked vs sham_inlet": 0.9935473331699747,
+      "outlet blocked vs sham_outlet": 0.7950800095533795,
+      "outlet1 vs sham_outlet": 1.0,
+      "outlet2 vs sham_outlet": 0.587566095177055,
+      "blocked (all) vs door": 0.8916720884840598,
+      "blocked excl outlet2 vs normal": 0.9999934965233005
+    },
+    "events": {
+      "none": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 30,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.756683649240845,
+              0.9808450570125951
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "inlet1": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.75
+          },
+          "inlet2": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "outlet1": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 20,
+            "carry_in": 2,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.7083872584460665,
+              0.988794413975849
+            ],
+            "median_delay_s": 1.85
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "inlet port": {
+            "hit": 20,
+            "carry_in": 2,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.7083872584460665,
+              0.988794413975849
+            ],
+            "median_delay_s": 1.85
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "outlet2 (separately)": {
+            "hit": 2,
+            "carry_in": 0,
+            "miss": 9,
+            "trials": 11,
+            "hit_ci95": [
+              0.02283119829995967,
+              0.5177558523601726
+            ],
+            "median_delay_s": 5.25
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "sham_outlet": {
+            "nuisance": 1,
+            "carry_in": 0,
+            "quiet": 10
+          },
+          "door": {
+            "nuisance": 0,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "sham (both)": {
+            "nuisance": 8,
+            "carry_in": 0,
+            "quiet": 14
+          },
+          "sham + door": {
+            "nuisance": 8,
+            "carry_in": 0,
+            "quiet": 18
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 39,
+            "hours": 0.7866666666666666,
+            "per_h": 49.57627118644068,
+            "upper95_per_h": 64.75390294413297
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 39,
+            "hours": 0.7966666666666666,
+            "per_h": 48.953974895397494,
+            "upper95_per_h": 63.941092446926284
+          },
+          "trial clips (outside cue)": {
+            "episodes": 7,
+            "hours": 0.21208333333333335,
+            "per_h": 33.005893909626714,
+            "upper95_per_h": 61.9950356106819
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "8 / 1 / 0 of 9",
+            "outlet2_hit_carry_miss": "0 / 0 / 3 of 3",
+            "fa_per_h_normal_plus_off": "19 [\u226440] (5 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "8 / 2 / 0 of 10",
+            "outlet2_hit_carry_miss": "1 / 0 / 2 of 3",
+            "fa_per_h_normal_plus_off": "171 [\u2264227] (34 in 0.20 h)"
+          }
+        }
+      },
+      "own": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 30,
+            "carry_in": 3,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.756683649240845,
+              0.9808450570125951
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "inlet1": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.75
+          },
+          "inlet2": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "outlet1": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 20,
+            "carry_in": 2,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.7083872584460665,
+              0.988794413975849
+            ],
+            "median_delay_s": 1.85
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "inlet port": {
+            "hit": 20,
+            "carry_in": 2,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.7083872584460665,
+              0.988794413975849
+            ],
+            "median_delay_s": 1.85
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 10,
+            "carry_in": 1,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.5872200830116173,
+              0.9977010277861857
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "outlet2 (separately)": {
+            "hit": 2,
+            "carry_in": 0,
+            "miss": 9,
+            "trials": 11,
+            "hit_ci95": [
+              0.02283119829995967,
+              0.5177558523601726
+            ],
+            "median_delay_s": 5.25
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "sham_outlet": {
+            "nuisance": 1,
+            "carry_in": 0,
+            "quiet": 10
+          },
+          "door": {
+            "nuisance": 0,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "sham (both)": {
+            "nuisance": 8,
+            "carry_in": 0,
+            "quiet": 14
+          },
+          "sham + door": {
+            "nuisance": 8,
+            "carry_in": 0,
+            "quiet": 18
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 39,
+            "hours": 0.7866666666666666,
+            "per_h": 49.57627118644068,
+            "upper95_per_h": 64.75390294413297
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 39,
+            "hours": 0.7966666666666666,
+            "per_h": 48.953974895397494,
+            "upper95_per_h": 63.941092446926284
+          },
+          "trial clips (outside cue)": {
+            "episodes": 7,
+            "hours": 0.21208333333333335,
+            "per_h": 33.005893909626714,
+            "upper95_per_h": 61.9950356106819
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "8 / 1 / 0 of 9",
+            "outlet2_hit_carry_miss": "0 / 0 / 3 of 3",
+            "fa_per_h_normal_plus_off": "19 [\u226440] (5 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "8 / 2 / 0 of 10",
+            "outlet2_hit_carry_miss": "1 / 0 / 2 of 3",
+            "fa_per_h_normal_plus_off": "171 [\u2264227] (34 in 0.20 h)"
+          }
+        }
+      }
+    }
+  },
+  "E5_no_outlet2": {
+    "C_per_fold": {
+      "S1": 0.1,
+      "S2": 0.1,
+      "S3": 1.0,
+      "S4": 10.0,
+      "S5": 0.1,
+      "S6": 0.1
+    },
+    "C_counts_all_fits": {
+      "0.1": 16,
+      "1.0": 11,
+      "10.0": 9
+    },
+    "c_per_fold": {
+      "S1": 132.0418,
+      "S2": 122.7186,
+      "S3": 783.1751,
+      "S4": 917.6745,
+      "S5": 344.3665,
+      "S6": 541.7805
+    },
+    "threshold_per_fold": {
+      "S1": 0.02125,
+      "S2": 0.02115,
+      "S3": 0.00718,
+      "S4": 0.00016,
+      "S5": 0.11425,
+      "S6": 0.09989
+    },
+    "train_median_per_fold": {
+      "S1": 0.000161,
+      "S2": 0.000172,
+      "S3": 9e-06,
+      "S4": 0.0,
+      "S5": 0.000332,
+      "S6": 0.000184
+    },
+    "window_fp_normal": {
+      "above": 8,
+      "windows": 7077,
+      "rate": 0.0011304224954076585
+    },
+    "gate_rate": {
+      "normal": 0.0,
+      "normal (normal clips only)": 0.0,
+      "anomaly inlet1": 0.0,
+      "anomaly inlet2": 0.0,
+      "anomaly outlet1": 0.0,
+      "anomaly outlet2": 0.0,
+      "sham": 0.0,
+      "door": 0.0,
+      "off": 1.0
+    },
+    "auc": {
+      "inlet blocked vs sham_inlet": 0.9993465653843012,
+      "outlet blocked vs sham_outlet": 0.8011304832417803,
+      "outlet1 vs sham_outlet": 1.0,
+      "outlet2 vs sham_outlet": 0.5997436308283929,
+      "blocked (all) vs door": 0.857297766211234,
+      "blocked excl outlet2 vs normal": 1.0
+    },
+    "events": {
+      "none": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 33,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.8942371899254207,
+              1.0
+            ],
+            "median_delay_s": 2.0
+          },
+          "inlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.7000000000000002
+          },
+          "inlet2": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.0
+          },
+          "outlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.2
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 22,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.8456274871844255,
+              1.0
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.0
+          },
+          "inlet port": {
+            "hit": 22,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.8456274871844255,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.2
+          },
+          "outlet2 (separately)": {
+            "hit": 2,
+            "carry_in": 0,
+            "miss": 9,
+            "trials": 11,
+            "hit_ci95": [
+              0.02283119829995967,
+              0.5177558523601726
+            ],
+            "median_delay_s": 5.1
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "sham_outlet": {
+            "nuisance": 0,
+            "carry_in": 0,
+            "quiet": 11
+          },
+          "door": {
+            "nuisance": 2,
+            "carry_in": 0,
+            "quiet": 2
+          },
+          "sham (both)": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 15
+          },
+          "sham + door": {
+            "nuisance": 9,
+            "carry_in": 0,
+            "quiet": 17
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 2,
+            "hours": 0.7866666666666666,
+            "per_h": 2.5423728813559325,
+            "upper95_per_h": 8.003127485430493
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 2,
+            "hours": 0.7966666666666666,
+            "per_h": 2.510460251046025,
+            "upper95_per_h": 7.902669818249358
+          },
+          "trial clips (outside cue)": {
+            "episodes": 0,
+            "hours": 0.21208333333333335,
+            "per_h": 0.0,
+            "upper95_per_h": 14.125260228938263
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "9 / 0 / 0 of 9",
+            "outlet2_hit_carry_miss": "1 / 0 / 2 of 3",
+            "fa_per_h_normal_plus_off": "8 [\u226424] (2 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "10 / 0 / 0 of 10",
+            "outlet2_hit_carry_miss": "0 / 0 / 3 of 3",
+            "fa_per_h_normal_plus_off": "0 [\u226415] (0 in 0.20 h)"
+          }
+        }
+      },
+      "own": {
+        "blockage": {
+          "blockage excl outlet2": {
+            "hit": 33,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 33,
+            "hit_ci95": [
+              0.8942371899254207,
+              1.0
+            ],
+            "median_delay_s": 2.0
+          },
+          "inlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 1.7000000000000002
+          },
+          "inlet2": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.0
+          },
+          "outlet1": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.2
+          },
+          "finger 1 (inlet1 + outlet1)": {
+            "hit": 22,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.8456274871844255,
+              1.0
+            ],
+            "median_delay_s": 1.9500000000000002
+          },
+          "finger 2 excl outlet2 (inlet2)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.0
+          },
+          "inlet port": {
+            "hit": 22,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 22,
+            "hit_ci95": [
+              0.8456274871844255,
+              1.0
+            ],
+            "median_delay_s": 1.9000000000000004
+          },
+          "outlet port excl outlet2 (outlet1)": {
+            "hit": 11,
+            "carry_in": 0,
+            "miss": 0,
+            "trials": 11,
+            "hit_ci95": [
+              0.7150858470818456,
+              1.0
+            ],
+            "median_delay_s": 2.2
+          },
+          "outlet2 (separately)": {
+            "hit": 2,
+            "carry_in": 0,
+            "miss": 9,
+            "trials": 11,
+            "hit_ci95": [
+              0.02283119829995967,
+              0.5177558523601726
+            ],
+            "median_delay_s": 5.1
+          }
+        },
+        "nuisance": {
+          "sham_inlet": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 4
+          },
+          "sham_outlet": {
+            "nuisance": 0,
+            "carry_in": 0,
+            "quiet": 11
+          },
+          "door": {
+            "nuisance": 2,
+            "carry_in": 0,
+            "quiet": 2
+          },
+          "sham (both)": {
+            "nuisance": 7,
+            "carry_in": 0,
+            "quiet": 15
+          },
+          "sham + door": {
+            "nuisance": 9,
+            "carry_in": 0,
+            "quiet": 17
+          }
+        },
+        "false_alarms": {
+          "normal clips": {
+            "episodes": 2,
+            "hours": 0.7866666666666666,
+            "per_h": 2.5423728813559325,
+            "upper95_per_h": 8.003127485430493
+          },
+          "off clips": {
+            "episodes": 0,
+            "hours": 0.01,
+            "per_h": 0.0,
+            "upper95_per_h": 299.573227355399
+          },
+          "normal + off clips": {
+            "episodes": 2,
+            "hours": 0.7966666666666666,
+            "per_h": 2.510460251046025,
+            "upper95_per_h": 7.902669818249358
+          },
+          "trial clips (outside cue)": {
+            "episodes": 0,
+            "hours": 0.21208333333333335,
+            "per_h": 0.0,
+            "upper95_per_h": 14.125260228938263
+          }
+        },
+        "per_session": {
+          "S1": {
+            "excl_outlet2_hit_carry_miss": "3 / 0 / 0 of 3",
+            "outlet2_hit_carry_miss": "1 / 0 / 1 of 2",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S2": {
+            "excl_outlet2_hit_carry_miss": "5 / 0 / 0 of 5",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226444] (0 in 0.07 h)"
+          },
+          "S3": {
+            "excl_outlet2_hit_carry_miss": "2 / 0 / 0 of 2",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226446] (0 in 0.07 h)"
+          },
+          "S4": {
+            "excl_outlet2_hit_carry_miss": "4 / 0 / 0 of 4",
+            "outlet2_hit_carry_miss": "0 / 0 / 1 of 1",
+            "fa_per_h_normal_plus_off": "0 [\u226422] (0 in 0.13 h)"
+          },
+          "S5": {
+            "excl_outlet2_hit_carry_miss": "9 / 0 / 0 of 9",
+            "outlet2_hit_carry_miss": "1 / 0 / 2 of 3",
+            "fa_per_h_normal_plus_off": "8 [\u226424] (2 in 0.26 h)"
+          },
+          "S6": {
+            "excl_outlet2_hit_carry_miss": "10 / 0 / 0 of 10",
+            "outlet2_hit_carry_miss": "0 / 0 / 3 of 3",
+            "fa_per_h_normal_plus_off": "0 [\u226415] (0 in 0.20 h)"
+          }
+        }
+      }
+    }
+  },
+  "auc_reference_05": {
+    "E0 (05)": {
+      "inlet blocked vs sham_inlet": 0.9850526831658908,
+      "outlet blocked vs sham_outlet": 0.8447575829949845,
+      "outlet1 vs sham_outlet": 1.0,
+      "outlet2 vs sham_outlet": 0.6875500721038295,
+      "blocked (all) vs door": 0.6611364129256128,
+      "blocked excl outlet2 vs normal": 0.9996872418932685
+    },
+    "E1 (05)": {
+      "inlet blocked vs sham_inlet": 0.9804786408559993,
+      "outlet blocked vs sham_outlet": 0.8230236446142822,
+      "outlet1 vs sham_outlet": 1.0,
+      "outlet2 vs sham_outlet": 0.6438070821983657,
+      "blocked (all) vs door": 0.6611364129256126,
+      "blocked excl outlet2 vs normal": 0.9992662895832631
+    }
+  },
+  "embedded_cost": [
+    {
+      "scorer": "E4",
+      "features": 80,
+      "feature ops": 9880,
+      "model params (scaler folded)": 243,
+      "params incl. scaler": 403,
+      "model MACs": 240,
+      "float32 bytes": 972,
+      "summary + model ops": 10123
+    },
+    {
+      "scorer": "E5",
+      "features": 82,
+      "feature ops": 15068,
+      "model params (scaler folded)": 249,
+      "params incl. scaler": 413,
+      "model MACs": 246,
+      "float32 bytes": 996,
+      "summary + model ops": 15317
+    },
+    {
+      "shared_log_mel_front_end_ops": 781959
+    }
+  ],
+  "runtime_s": {
+    "E4": 50.7,
+    "E5": 45.6,
+    "E4_no_outlet2": 31.6,
+    "E5_no_outlet2": 29.9
+  }
+}

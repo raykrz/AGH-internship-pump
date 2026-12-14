@@ -1,0 +1,280 @@
+session,group,above,windows,rate,scorer
+all,normal,175,7077,0.024727992087042534,E1
+all,normal (normal clips only),110,5664,0.01942090395480226,E1
+all,anomaly inlet1,78,78,1.0,E1
+all,anomaly inlet2,80,81,0.9876543209876543,E1
+all,anomaly outlet1,80,80,1.0,E1
+all,anomaly outlet2,26,79,0.3291139240506329,E1
+all,sham,43,156,0.27564102564102566,E1
+all,door,13,29,0.4482758620689655,E1
+all,off,72,72,1.0,E1
+S1,normal,164,674,0.2433234421364985,E1
+S1,normal (normal clips only),99,472,0.2097457627118644,E1
+S1,anomaly inlet1,15,15,1.0,E1
+S1,anomaly inlet2,0,0,,E1
+S1,anomaly outlet1,7,7,1.0,E1
+S1,anomaly outlet2,10,14,0.7142857142857143,E1
+S1,sham,12,29,0.41379310344827586,E1
+S1,door,5,7,0.7142857142857143,E1
+S1,off,0,0,,E1
+S2,normal,2,674,0.002967359050445104,E1
+S2,normal (normal clips only),2,472,0.00423728813559322,E1
+S2,anomaly inlet1,7,7,1.0,E1
+S2,anomaly inlet2,15,15,1.0,E1
+S2,anomaly outlet1,14,14,1.0,E1
+S2,anomaly outlet2,0,7,0.0,E1
+S2,sham,0,21,0.0,E1
+S2,door,3,8,0.375,E1
+S2,off,18,18,1.0,E1
+S3,normal,0,633,0.0,E1
+S3,normal (normal clips only),0,472,0.0,E1
+S3,anomaly inlet1,7,7,1.0,E1
+S3,anomaly inlet2,0,0,,E1
+S3,anomaly outlet1,8,8,1.0,E1
+S3,anomaly outlet2,0,7,0.0,E1
+S3,sham,5,28,0.17857142857142858,E1
+S3,door,3,7,0.42857142857142855,E1
+S3,off,0,0,,E1
+S4,normal,0,1084,0.0,E1
+S4,normal (normal clips only),0,944,0.0,E1
+S4,anomaly inlet1,7,7,1.0,E1
+S4,anomaly inlet2,14,14,1.0,E1
+S4,anomaly outlet1,7,7,1.0,E1
+S4,anomaly outlet2,0,7,0.0,E1
+S4,sham,2,14,0.14285714285714285,E1
+S4,door,0,0,,E1
+S4,off,18,18,1.0,E1
+S5,normal,1,2254,0.00044365572315882877,E1
+S5,normal (normal clips only),1,1888,0.0005296610169491525,E1
+S5,anomaly inlet1,21,21,1.0,E1
+S5,anomaly inlet2,29,30,0.9666666666666667,E1
+S5,anomaly outlet1,15,15,1.0,E1
+S5,anomaly outlet2,3,23,0.13043478260869565,E1
+S5,sham,8,43,0.18604651162790697,E1
+S5,door,0,0,,E1
+S5,off,18,18,1.0,E1
+S6,normal,8,1758,0.004550625711035267,E1
+S6,normal (normal clips only),8,1416,0.005649717514124294,E1
+S6,anomaly inlet1,21,21,1.0,E1
+S6,anomaly inlet2,22,22,1.0,E1
+S6,anomaly outlet1,29,29,1.0,E1
+S6,anomaly outlet2,13,21,0.6190476190476191,E1
+S6,sham,16,21,0.7619047619047619,E1
+S6,door,2,7,0.2857142857142857,E1
+S6,off,18,18,1.0,E1
+all,normal,177,7077,0.025010597710894446,E2
+all,normal (normal clips only),119,5664,0.021009887005649718,E2
+all,anomaly inlet1,78,78,1.0,E2
+all,anomaly inlet2,77,81,0.9506172839506173,E2
+all,anomaly outlet1,80,80,1.0,E2
+all,anomaly outlet2,13,79,0.16455696202531644,E2
+all,sham,30,156,0.19230769230769232,E2
+all,door,9,29,0.3103448275862069,E2
+all,off,72,72,1.0,E2
+S1,normal,169,674,0.2507418397626113,E2
+S1,normal (normal clips only),111,472,0.23516949152542374,E2
+S1,anomaly inlet1,15,15,1.0,E2
+S1,anomaly inlet2,0,0,,E2
+S1,anomaly outlet1,7,7,1.0,E2
+S1,anomaly outlet2,10,14,0.7142857142857143,E2
+S1,sham,12,29,0.41379310344827586,E2
+S1,door,3,7,0.42857142857142855,E2
+S1,off,0,0,,E2
+S2,normal,0,674,0.0,E2
+S2,normal (normal clips only),0,472,0.0,E2
+S2,anomaly inlet1,7,7,1.0,E2
+S2,anomaly inlet2,13,15,0.8666666666666667,E2
+S2,anomaly outlet1,14,14,1.0,E2
+S2,anomaly outlet2,0,7,0.0,E2
+S2,sham,0,21,0.0,E2
+S2,door,2,8,0.25,E2
+S2,off,18,18,1.0,E2
+S3,normal,0,633,0.0,E2
+S3,normal (normal clips only),0,472,0.0,E2
+S3,anomaly inlet1,7,7,1.0,E2
+S3,anomaly inlet2,0,0,,E2
+S3,anomaly outlet1,8,8,1.0,E2
+S3,anomaly outlet2,0,7,0.0,E2
+S3,sham,2,28,0.07142857142857142,E2
+S3,door,2,7,0.2857142857142857,E2
+S3,off,0,0,,E2
+S4,normal,0,1084,0.0,E2
+S4,normal (normal clips only),0,944,0.0,E2
+S4,anomaly inlet1,7,7,1.0,E2
+S4,anomaly inlet2,12,14,0.8571428571428571,E2
+S4,anomaly outlet1,7,7,1.0,E2
+S4,anomaly outlet2,0,7,0.0,E2
+S4,sham,1,14,0.07142857142857142,E2
+S4,door,0,0,,E2
+S4,off,18,18,1.0,E2
+S5,normal,3,2254,0.0013309671694764862,E2
+S5,normal (normal clips only),3,1888,0.0015889830508474577,E2
+S5,anomaly inlet1,21,21,1.0,E2
+S5,anomaly inlet2,30,30,1.0,E2
+S5,anomaly outlet1,15,15,1.0,E2
+S5,anomaly outlet2,3,23,0.13043478260869565,E2
+S5,sham,8,43,0.18604651162790697,E2
+S5,door,0,0,,E2
+S5,off,18,18,1.0,E2
+S6,normal,5,1758,0.002844141069397042,E2
+S6,normal (normal clips only),5,1416,0.0035310734463276836,E2
+S6,anomaly inlet1,21,21,1.0,E2
+S6,anomaly inlet2,22,22,1.0,E2
+S6,anomaly outlet1,29,29,1.0,E2
+S6,anomaly outlet2,0,21,0.0,E2
+S6,sham,7,21,0.3333333333333333,E2
+S6,door,2,7,0.2857142857142857,E2
+S6,off,18,18,1.0,E2
+all,normal,178,7077,0.025151900522820403,E3
+all,normal (normal clips only),120,5664,0.0211864406779661,E3
+all,anomaly inlet1,78,78,1.0,E3
+all,anomaly inlet2,81,81,1.0,E3
+all,anomaly outlet1,80,80,1.0,E3
+all,anomaly outlet2,28,79,0.35443037974683544,E3
+all,sham,36,156,0.23076923076923078,E3
+all,door,13,29,0.4482758620689655,E3
+all,off,72,72,1.0,E3
+S1,normal,169,674,0.2507418397626113,E3
+S1,normal (normal clips only),111,472,0.23516949152542374,E3
+S1,anomaly inlet1,15,15,1.0,E3
+S1,anomaly inlet2,0,0,,E3
+S1,anomaly outlet1,7,7,1.0,E3
+S1,anomaly outlet2,10,14,0.7142857142857143,E3
+S1,sham,10,29,0.3448275862068966,E3
+S1,door,5,7,0.7142857142857143,E3
+S1,off,0,0,,E3
+S2,normal,2,674,0.002967359050445104,E3
+S2,normal (normal clips only),2,472,0.00423728813559322,E3
+S2,anomaly inlet1,7,7,1.0,E3
+S2,anomaly inlet2,15,15,1.0,E3
+S2,anomaly outlet1,14,14,1.0,E3
+S2,anomaly outlet2,0,7,0.0,E3
+S2,sham,0,21,0.0,E3
+S2,door,3,8,0.375,E3
+S2,off,18,18,1.0,E3
+S3,normal,0,633,0.0,E3
+S3,normal (normal clips only),0,472,0.0,E3
+S3,anomaly inlet1,7,7,1.0,E3
+S3,anomaly inlet2,0,0,,E3
+S3,anomaly outlet1,8,8,1.0,E3
+S3,anomaly outlet2,0,7,0.0,E3
+S3,sham,2,28,0.07142857142857142,E3
+S3,door,3,7,0.42857142857142855,E3
+S3,off,0,0,,E3
+S4,normal,0,1084,0.0,E3
+S4,normal (normal clips only),0,944,0.0,E3
+S4,anomaly inlet1,7,7,1.0,E3
+S4,anomaly inlet2,14,14,1.0,E3
+S4,anomaly outlet1,7,7,1.0,E3
+S4,anomaly outlet2,0,7,0.0,E3
+S4,sham,2,14,0.14285714285714285,E3
+S4,door,0,0,,E3
+S4,off,18,18,1.0,E3
+S5,normal,3,2254,0.0013309671694764862,E3
+S5,normal (normal clips only),3,1888,0.0015889830508474577,E3
+S5,anomaly inlet1,21,21,1.0,E3
+S5,anomaly inlet2,30,30,1.0,E3
+S5,anomaly outlet1,15,15,1.0,E3
+S5,anomaly outlet2,6,23,0.2608695652173913,E3
+S5,sham,8,43,0.18604651162790697,E3
+S5,door,0,0,,E3
+S5,off,18,18,1.0,E3
+S6,normal,4,1758,0.0022753128555176336,E3
+S6,normal (normal clips only),4,1416,0.002824858757062147,E3
+S6,anomaly inlet1,21,21,1.0,E3
+S6,anomaly inlet2,22,22,1.0,E3
+S6,anomaly outlet1,29,29,1.0,E3
+S6,anomaly outlet2,12,21,0.5714285714285714,E3
+S6,sham,14,21,0.6666666666666666,E3
+S6,door,2,7,0.2857142857142857,E3
+S6,off,18,18,1.0,E3
+all,normal,8,5770,0.0013864818024263432,Ecal_E2
+all,normal (normal clips only),6,4720,0.001271186440677966,Ecal_E2
+all,anomaly inlet1,56,56,1.0,Ecal_E2
+all,anomaly inlet2,66,81,0.8148148148148148,Ecal_E2
+all,anomaly outlet1,65,65,1.0,Ecal_E2
+all,anomaly outlet2,10,58,0.1724137931034483,Ecal_E2
+all,sham,14,99,0.1414141414141414,Ecal_E2
+all,door,5,15,0.3333333333333333,Ecal_E2
+all,off,72,72,1.0,Ecal_E2
+S2,normal,4,674,0.005934718100890208,Ecal_E2
+S2,normal (normal clips only),2,472,0.00423728813559322,Ecal_E2
+S2,anomaly inlet1,7,7,1.0,Ecal_E2
+S2,anomaly inlet2,15,15,1.0,Ecal_E2
+S2,anomaly outlet1,14,14,1.0,Ecal_E2
+S2,anomaly outlet2,0,7,0.0,Ecal_E2
+S2,sham,7,21,0.3333333333333333,Ecal_E2
+S2,door,3,8,0.375,Ecal_E2
+S2,off,18,18,1.0,Ecal_E2
+S4,normal,0,1084,0.0,Ecal_E2
+S4,normal (normal clips only),0,944,0.0,Ecal_E2
+S4,anomaly inlet1,7,7,1.0,Ecal_E2
+S4,anomaly inlet2,0,14,0.0,Ecal_E2
+S4,anomaly outlet1,7,7,1.0,Ecal_E2
+S4,anomaly outlet2,0,7,0.0,Ecal_E2
+S4,sham,0,14,0.0,Ecal_E2
+S4,door,0,0,,Ecal_E2
+S4,off,18,18,1.0,Ecal_E2
+S5,normal,1,2254,0.00044365572315882877,Ecal_E2
+S5,normal (normal clips only),1,1888,0.0005296610169491525,Ecal_E2
+S5,anomaly inlet1,21,21,1.0,Ecal_E2
+S5,anomaly inlet2,29,30,0.9666666666666667,Ecal_E2
+S5,anomaly outlet1,15,15,1.0,Ecal_E2
+S5,anomaly outlet2,3,23,0.13043478260869565,Ecal_E2
+S5,sham,0,43,0.0,Ecal_E2
+S5,door,0,0,,Ecal_E2
+S5,off,18,18,1.0,Ecal_E2
+S6,normal,3,1758,0.0017064846416382253,Ecal_E2
+S6,normal (normal clips only),3,1416,0.00211864406779661,Ecal_E2
+S6,anomaly inlet1,21,21,1.0,Ecal_E2
+S6,anomaly inlet2,22,22,1.0,Ecal_E2
+S6,anomaly outlet1,29,29,1.0,Ecal_E2
+S6,anomaly outlet2,7,21,0.3333333333333333,Ecal_E2
+S6,sham,7,21,0.3333333333333333,Ecal_E2
+S6,door,2,7,0.2857142857142857,Ecal_E2
+S6,off,18,18,1.0,Ecal_E2
+all,normal,10,5770,0.0017331022530329288,E2_4sess
+all,normal (normal clips only),6,4720,0.001271186440677966,E2_4sess
+all,anomaly inlet1,56,56,1.0,E2_4sess
+all,anomaly inlet2,67,81,0.8271604938271605,E2_4sess
+all,anomaly outlet1,65,65,1.0,E2_4sess
+all,anomaly outlet2,1,58,0.017241379310344827,E2_4sess
+all,sham,16,99,0.16161616161616163,E2_4sess
+all,door,5,15,0.3333333333333333,E2_4sess
+all,off,72,72,1.0,E2_4sess
+S2,normal,6,674,0.008902077151335312,E2_4sess
+S2,normal (normal clips only),2,472,0.00423728813559322,E2_4sess
+S2,anomaly inlet1,7,7,1.0,E2_4sess
+S2,anomaly inlet2,15,15,1.0,E2_4sess
+S2,anomaly outlet1,14,14,1.0,E2_4sess
+S2,anomaly outlet2,0,7,0.0,E2_4sess
+S2,sham,4,21,0.19047619047619047,E2_4sess
+S2,door,3,8,0.375,E2_4sess
+S2,off,18,18,1.0,E2_4sess
+S4,normal,0,1084,0.0,E2_4sess
+S4,normal (normal clips only),0,944,0.0,E2_4sess
+S4,anomaly inlet1,7,7,1.0,E2_4sess
+S4,anomaly inlet2,1,14,0.07142857142857142,E2_4sess
+S4,anomaly outlet1,7,7,1.0,E2_4sess
+S4,anomaly outlet2,0,7,0.0,E2_4sess
+S4,sham,0,14,0.0,E2_4sess
+S4,door,0,0,,E2_4sess
+S4,off,18,18,1.0,E2_4sess
+S5,normal,1,2254,0.00044365572315882877,E2_4sess
+S5,normal (normal clips only),1,1888,0.0005296610169491525,E2_4sess
+S5,anomaly inlet1,21,21,1.0,E2_4sess
+S5,anomaly inlet2,29,30,0.9666666666666667,E2_4sess
+S5,anomaly outlet1,15,15,1.0,E2_4sess
+S5,anomaly outlet2,1,23,0.043478260869565216,E2_4sess
+S5,sham,5,43,0.11627906976744186,E2_4sess
+S5,door,0,0,,E2_4sess
+S5,off,18,18,1.0,E2_4sess
+S6,normal,3,1758,0.0017064846416382253,E2_4sess
+S6,normal (normal clips only),3,1416,0.00211864406779661,E2_4sess
+S6,anomaly inlet1,21,21,1.0,E2_4sess
+S6,anomaly inlet2,22,22,1.0,E2_4sess
+S6,anomaly outlet1,29,29,1.0,E2_4sess
+S6,anomaly outlet2,0,21,0.0,E2_4sess
+S6,sham,7,21,0.3333333333333333,E2_4sess
+S6,door,2,7,0.2857142857142857,E2_4sess
+S6,off,18,18,1.0,E2_4sess

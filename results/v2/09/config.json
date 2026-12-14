@@ -1,0 +1,36 @@
+{
+  "notebook": "09_final_evaluation_v2",
+  "run": "test set seen once before (iteration 1)",
+  "split": "test",
+  "manifest_verified_files": [
+    "features/feature_config.json",
+    "models/v2/detector.json",
+    "models/v2/detector_params.h",
+    "notebooks/08_alarm_rule_and_freeze.ipynb",
+    "notebooks/09_final_evaluation_v2.ipynb",
+    "src/pumpdet/__init__.py",
+    "src/pumpdet/calib.py",
+    "src/pumpdet/events.py",
+    "src/pumpdet/features.py",
+    "src/pumpdet/gate.py",
+    "src/pumpdet/pipeline.py",
+    "src/pumpdet/supervised.py"
+  ],
+  "events": {
+    "k": 4,
+    "n": 4,
+    "release_m": null,
+    "gate": "gate = P(pump not running) > 0.5 (pumpdet.gate, level + pump_like)",
+    "zone_offsets": [
+      0.5,
+      0.5
+    ],
+    "fa_exclusion": [
+      0.0,
+      2.0
+    ],
+    "hop_s": 0.5
+  },
+  "threshold": 710.7983221903348,
+  "no_reselection": true
+}

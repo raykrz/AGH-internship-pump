@@ -148,16 +148,95 @@ From the repo root: `source ../tools/env.sh && uv sync`. Then open the notebooks
 **Baseline**
 - The Mahalanobis baseline has a higher AUC (0.995) and catches all of `outlet2`, but it is even worse on shams.
 
-## Rest of the internship (iteration 2 onward)
+## Iteration 2 contract (approved 2026-12-14)
 
-Each step is a new notebook, so iteration 1 stays reproducible. Keep the test split sealed: only the final notebook of an iteration may read it.
+This replaces the earlier "rest of the internship" roadmap, which is kept in git commit `V1`. Iteration 1 notebooks 01–04, `models/` and `results/0[1-4]_*` stay exactly as they are.
 
-| # | Phase | What to do | Done when |
+**Decisions from the owner**
+
+| Topic | Decision | Consequence |
+|---|---|---|
+| New recordings | None. Only the 175 recorded clips are used. | No "≤ 1 false alarm per hour" claim is possible. There are only 47 min of train-normal audio and 20 min of test-normal audio, and such a claim would need about 3 h with zero alarms. Targets are goals; results are reported with their counts and upper bounds. |
+| Labels `1` and `2` | Both are finger blockages. | They are called **finger condition 1 / 2**, not severity. They are reported separately, with no ranking. |
+| Pump `off` | It is "nothing": it is not a fault and must never raise an alarm. | It is used to (a) teach a "nothing / pump not running" state that gates the detector, and (b) test microphone-level calibration. |
+| Test split (53 clips) | It stays sealed until the owner explicitly authorises the final run. | It was scored once in iteration 1, so the iteration-2 final run is reported as **"test set seen once before"**. |
+
+**Data rule.** Notebooks 05–08 read only `features/windows_train.{npz,csv}`, `dataset/metadata.csv` rows with `split == "train"`, and `dataset/train/` WAVs. Each one asserts this and fails otherwise. Notebook 09 is the only place the test split may be opened, and only after authorisation.
+
+**Folds.** Outer folds are leave-one-session-out over S1–S6 within the 122 train clips, giving 6 folds. They are saved in `results/v2/05/folds.csv`. Anything that is fitted or chosen inside a fold uses only that fold's training sessions. Threshold calibration uses *inner* leave-one-session-out over the remaining 5 sessions. The outer held-out session is never used for fitting, calibration, early stopping or quantisation.
+
+**Threshold rule (no double use).** For each fitted scorer, the threshold is `c × median(score of its own training-normal windows)`. The multiplier `c` is chosen on pooled inner out-of-fold normal-window scores, so that `target_fp` of them lie above the threshold. `target_fp` defaults to 1 %, and notebook 08 may change it. The final refit on all train data reuses the same `c` rule. Autoencoders train for a fixed number of epochs, so they need no early-stopping split.
+
+**Event rule.** Shared code lives in `src/pumpdet/events.py` and is tested by `tests/test_events.py`.
+- **Decisions:** one per window, at `end_s`, in time order within a clip. The alarm state starts OFF at each clip start, and windows from different clips are never joined. `ignore` windows are still scored and replayed, as on the board.
+- **Default persistence:** the alarm is ON when at least 2 of the last 3 decisions are above the threshold. An *episode* starts on a rising edge.
+- **Gate:** if the "nothing" detector says the pump is not running, that window's decision is forced below the threshold.
+- **Zone of a trial:** `(cue_on_s + 0.5, cue_off_s + 0.5]`, measured on decision times.
+- **Blockage trial outcomes:**
+  - **hit:** an episode starts inside the zone;
+  - **carry-in:** the alarm is already ON at the last decision at or before `cue_on_s + 0.5`, and no new episode starts inside the zone;
+  - **miss:** everything else.
+
+  Carry-ins are not hits. Every trial stays in the denominator.
+- **Delay:** the first in-zone onset minus `cue_on_s`. It is **cue-relative**: it includes the human reaction time, measured in phase 2 at a median of 1.1 s.
+- **Sham / door trials:** an episode starting inside the zone is a *nuisance alarm*. Carry-ins are reported separately.
+- **False alarms:**
+  - every episode in a `normal` clip;
+  - every episode in an `off` clip;
+  - episodes in trial clips that start outside `[cue_on_s, cue_off_s + 2.0]`.
+
+  Exposure is the number of decisions × 0.5 s, counting only the part of each clip that can produce a false alarm.
+- **Reporting:** each rate comes with its counts, pooled and per session. False alarms per hour get an exact Poisson 95 % upper bound. Trial proportions get Clopper–Pearson 95 % intervals.
+
+**Experiments** (development estimates; selecting on outer folds makes them optimistic)
+
+| ID | Scorer | Features | Notebook |
 |---|---|---|---|
-| 5 | Validation fix | Use more validation clips, and use whole-session holdout (leave-one-session-out across S1–S6) on the train split to set the threshold. Report how the false-positive rate varies by session. | The threshold is stable across folds, and the validation false-positive rate predicts test within about 2 points. |
-| 6 | Alarm logic | Tune persistence (k of n windows, minimum duration) on the train split only, targeting at most 1 false alarm per hour. | A curve of false alarms per hour against trial hit rate, made on train. |
-| 7 | Sham/door rejection | Compare: (a) a supervised classifier for normal / inlet / outlet / other (sham, door, off) on the same log-mel features; (b) the autoencoder score plus a second-stage classifier. Both must fit in 150 KB int8. | Shams and doors flagged in under 10 % of windows, with blockages still above 95 %. |
-| 8 | Re-test | One new `05_evaluate_v2.ipynb` on the sealed test split, with the same metrics as notebook 04. | Iteration-2 numbers sit next to iteration 1's. |
-| 9 | Optional new data | Re-record a stronger `outlet2`, plus a whole new session that goes only into test, so you can make an honest claim about a new day or placement. | |
-| 10 | Firmware | Phase 9 sketch: on-device log-mel matching `feature_config.json` (check it against Python on the same WAV), TFLite Micro with `model_data.h`, the alarm rule, and LED colours. Measure latency and arena size. | The board's scores match Python on recorded clips, and the LED reacts live. |
-| 11 | Report | Write-up from `results/`: method, iteration 1 vs 2, limitations (shuffle-split optimism, small groups). | |
+| E0 | Frame autoencoder (iteration-1 architecture), refitted per fold | v1 log-mel | 05 |
+| E1 | Mahalanobis (Ledoit-Wolf) | v1 per-band mean and std (80) | 05 |
+| E2 | E1 | frame-centred log-mel mean/std (80): shape only | 06 |
+| E3 | E1 | centred + mean and std of the frame level (82) | 06 |
+| E-cal | Best of E1–E3 | minus the session's `off` spectrum (S2, S4, S5, S6 only, because the S1 and S3 off clips are in test) | 06 |
+| E-nothing | Pump-running detector | frame level, or a small classifier | 06 |
+| E4 | L2 logistic regression: nothing / normal / blocked; shams and doors are "normal"; weighted per trial | v1 (80) | 07 |
+| E5 | E4 | E3 features (82) | 07 |
+| E6 | MLP 32-16 | best feature set | 07, only if E4/E5 clearly underfit |
+
+Feature v2 (centring) is computed from the existing v1 arrays: `X - X.mean(axis=2, keepdims=True)`, with the level `X.mean(axis=2)`. The v1 contract and the WAV pipeline do not change.
+
+**Selection criteria (fixed before running)**, applied in notebook 08 to pooled outer-fold results with the gate and the best persistence rule:
+1. Hit rate ≥ 90 % on blockage trials excluding `outlet2` (outlet2 is reported separately).
+2. Among the scorers that pass, the lowest false alarms per hour on normal and off clips.
+3. If tied, the fewest sham and door nuisance alarms.
+4. If still tied, the simplest model.
+
+If no scorer meets criterion 1, the best trade-off is shown and the gap is reported. The goals, which are not claims, are: ≤ 1 false alarm per hour, ≥ 95 % hits excluding outlet2, ≤ 5 % sham and door nuisance alarms.
+
+**Notebooks and outputs**
+
+| Notebook | Output folder | Status |
+|---|---|---|
+| `05_grouped_validation.ipynb` | `results/v2/05/` | done |
+| `06_features_calibration.ipynb` | `results/v2/06/` | done |
+| `07_supervised_models.ipynb` | `results/v2/07/` | done |
+| `08_alarm_rule_and_freeze.ipynb` | `results/v2/08/`, `models/v2/` | done: E1, 4 consecutive, target_fp 0.2 % |
+| `09_final_evaluation_v2.ipynb` | `results/v2/09/` | done: run once on 2026-12-14, authorised by the owner |
+
+**Not included:** new recordings, firmware and on-board measurements, temporal CNNs, harmonic features, mixture models and a causal-DC ablation. DC removal has no effect on the features: mel bands start at 50 Hz, as shown in phase 2.
+
+## Iteration 2 results (final run, test set seen once before in iteration 1)
+
+The frozen detector is E1 (Ledoit-Wolf Mahalanobis on per-band mean/std), gated by the pump-running detector, alarming after 4 consecutive windows above the threshold (`target_fp` 0.2 %). It was scored once on the 53 test clips; nothing was tuned on them. The output is in `results/v2/09/`.
+
+| Measure | Result | Goal |
+|---|---|---|
+| Blockage trials excluding outlet2 | **14/14 hits**, 0 carry-ins (95 % CI 77–100 %) | ≥ 95 %: met on the count, not provable at n = 14 |
+| outlet2 | 0/5 | reported separately |
+| False alarms on normal + off clips | **0 in 20 min** (95 % upper bound 9.0/h) | ≤ 1/h: not provable with 20 min |
+| False alarms in trial clips, outside the cue | 0 in 5.6 min | |
+| Sham nuisance alarms | 0/10 | |
+| Door nuisance alarms | 1/2 | |
+| Sham + door combined | 1/12 = 8.3 % (95 % CI 0.2–38 %) | ≤ 5 %: **missed** |
+| Cue-relative delay (median, P90) | 3.5 s, 4.1 s (includes about 1.1 s human reaction) | |
+
+Iteration 1's "18/19 trials, 82 FA/h, 9/10 shams, 2/2 doors" used a more generous hit definition and no gate, so it is not the same measure.

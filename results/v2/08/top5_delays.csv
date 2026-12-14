@@ -1,0 +1,6 @@
+config,hits,median delay s,P90 delay s,same scorer/target with 2-of-3: median,2-of-3: P90
+#1 E1 | 4 consecutive | target 0.2%,32,3.25,3.79,2.3,2.8800000000000003
+#2 E5_no_outlet2 | 4 consecutive | target 0.2%,33,3.0,3.48,2.0,2.48
+#3 E0 | 4 consecutive | target 1.0%,33,2.9000000000000004,3.5,1.9000000000000004,2.5
+#4 E0 | 4 consecutive | target 0.5%,33,3.0,3.66,2.0,2.66
+#5 E0 | 4 consecutive | target 0.2%,31,3.0999999999999996,3.7,2.0999999999999996,2.7

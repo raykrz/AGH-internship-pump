@@ -1,0 +1,1117 @@
+file,session,label,kind,cue_on_s,cue_off_s,n_decisions,n_episodes,finger,trial,outcome,on_at_zone_start,delay_s,fa_episodes,fa_exposure_s,scorer,gate
+train/door/S1_door_001.wav,S1,door,distractor,6.1,12.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E1,none
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E1,none
+train/door/S3_door_001.wav,S3,door,distractor,7.8,13.8,38,1,,nuisance,nuisance,False,2.7,0,11.0,E1,none
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E1,none
+train/inlet1/S1_inlet1_001.wav,S1,inlet1,anomaly_inlet,7.5,13.5,38,1,1.0,blockage,carry_in,True,,1,10.5,E1,none
+train/inlet1/S1_inlet1_002.wav,S1,inlet1,anomaly_inlet,6.9,12.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E1,none
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E1,none
+train/inlet1/S3_inlet1_002.wav,S3,inlet1,anomaly_inlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E1,none
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E1,none
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,none
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E1,none
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E1,none
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E1,none
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E1,none
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E1,none
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,1,2.0,blockage,hit,False,2.0999999999999996,0,11.0,E1,none
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E1,none
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.4000000000000004,0,11.0,E1,none
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,1,2.0,blockage,hit,False,3.3,0,11.0,E1,none
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E1,none
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.5,0,10.5,E1,none
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E1,none
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E1,none
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E1,none
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,none
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E1,none
+train/normal/S1_normal_001.wav,S1,normal,normal,,,118,4,,,,False,,4,59.0,E1,none
+train/normal/S1_normal_002.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S1_normal_005.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S1_normal_006.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,E1,none
+train/normal/S3_normal_001.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S3_normal_003.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S3_normal_004.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S3_normal_005.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,2,,,,False,,2,59.0,E1,none
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E1,none
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,none
+train/off/S2_off_001.wav,S2,off,off,,,18,1,,,,False,,1,9.0,E1,none
+train/off/S4_off_001.wav,S4,off,off,,,18,1,,,,False,,1,9.0,E1,none
+train/off/S5_off_001.wav,S5,off,off,,,18,1,,,,False,,1,9.0,E1,none
+train/off/S6_off_001.wav,S6,off,off,,,18,1,,,,False,,1,9.0,E1,none
+train/outlet1/S1_outlet1_002.wav,S1,outlet1,anomaly_outlet,7.3,13.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E1,none
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E1,none
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E1,none
+train/outlet1/S3_outlet1_002.wav,S3,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.5,0,10.5,E1,none
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,none
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,none
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.0,0,10.5,E1,none
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,1.5,0,10.5,E1,none
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,1.7999999999999998,0,11.0,E1,none
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E1,none
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E1,none
+train/outlet2/S1_outlet2_001.wav,S1,outlet2,anomaly_outlet,7.1,13.1,38,1,2.0,blockage,carry_in,True,,1,11.0,E1,none
+train/outlet2/S1_outlet2_002.wav,S1,outlet2,anomaly_outlet,6.3,12.3,38,1,2.0,blockage,hit,False,5.2,0,11.0,E1,none
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E1,none
+train/outlet2/S3_outlet2_002.wav,S3,outlet2,anomaly_outlet,5.8,11.8,38,0,2.0,blockage,miss,False,,0,11.0,E1,none
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E1,none
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E1,none
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,5.0,0,10.5,E1,none
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E1,none
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,1,2.0,blockage,hit,False,6.4,0,11.0,E1,none
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,1,2.0,blockage,hit,False,4.1,0,11.0,E1,none
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,1,2.0,blockage,hit,False,3.3,0,11.0,E1,none
+train/sham_inlet/S1_sham_inlet_001.wav,S1,sham_inlet,sham,6.8,12.8,38,3,,nuisance,nuisance,False,0.7000000000000002,2,11.0,E1,none
+train/sham_inlet/S1_sham_inlet_002.wav,S1,sham_inlet,sham,7.4,13.4,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_inlet/S3_sham_inlet_001.wav,S3,sham_inlet,sham,6.8,12.8,38,1,,nuisance,nuisance,False,5.2,0,11.0,E1,none
+train/sham_inlet/S3_sham_inlet_002.wav,S3,sham_inlet,sham,7.1,13.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E1,none
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E1,none
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E1,none
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,5.6,0,11.0,E1,none
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.3,0,11.0,E1,none
+train/sham_outlet/S1_sham_outlet_001.wav,S1,sham_outlet,sham,6.8,12.8,38,1,,nuisance,carry_in,True,,1,11.0,E1,none
+train/sham_outlet/S1_sham_outlet_002.wav,S1,sham_outlet,sham,6.0,12.0,38,0,,nuisance,quiet,False,,0,10.5,E1,none
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_outlet/S3_sham_outlet_001.wav,S3,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_outlet/S3_sham_outlet_002.wav,S3,sham_outlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E1,none
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E1,none
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,1,,nuisance,nuisance,False,3.7,0,11.0,E1,none
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E1,none
+train/door/S1_door_001.wav,S1,door,distractor,6.1,12.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E2,none
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E2,none
+train/door/S3_door_001.wav,S3,door,distractor,7.8,13.8,38,1,,nuisance,nuisance,False,2.7,0,11.0,E2,none
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E2,none
+train/inlet1/S1_inlet1_001.wav,S1,inlet1,anomaly_inlet,7.5,13.5,38,1,1.0,blockage,carry_in,True,,1,10.5,E2,none
+train/inlet1/S1_inlet1_002.wav,S1,inlet1,anomaly_inlet,6.9,12.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,none
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,none
+train/inlet1/S3_inlet1_002.wav,S3,inlet1,anomaly_inlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.8,0,11.0,E2,none
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,none
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E2,none
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E2,none
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E2,none
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2,none
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2,none
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E2,none
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,2,2.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,none
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E2,none
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,none
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,1,2.0,blockage,hit,False,3.8,0,11.0,E2,none
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E2,none
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.0,0,10.5,E2,none
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E2,none
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E2,none
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E2,none
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E2,none
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E2,none
+train/normal/S1_normal_001.wav,S1,normal,normal,,,118,2,,,,False,,2,59.0,E2,none
+train/normal/S1_normal_002.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S1_normal_005.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S1_normal_006.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S3_normal_001.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S3_normal_003.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S3_normal_004.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S3_normal_005.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,1,,,,False,,1,59.0,E2,none
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E2,none
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,none
+train/off/S2_off_001.wav,S2,off,off,,,18,1,,,,False,,1,9.0,E2,none
+train/off/S4_off_001.wav,S4,off,off,,,18,1,,,,False,,1,9.0,E2,none
+train/off/S5_off_001.wav,S5,off,off,,,18,1,,,,False,,1,9.0,E2,none
+train/off/S6_off_001.wav,S6,off,off,,,18,1,,,,False,,1,9.0,E2,none
+train/outlet1/S1_outlet1_002.wav,S1,outlet1,anomaly_outlet,7.3,13.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E2,none
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E2,none
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,none
+train/outlet1/S3_outlet1_002.wav,S3,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,3.0,0,10.5,E2,none
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,none
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,none
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.0,0,10.5,E2,none
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,E2,none
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,1.7999999999999998,0,11.0,E2,none
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E2,none
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,none
+train/outlet2/S1_outlet2_001.wav,S1,outlet2,anomaly_outlet,7.1,13.1,38,1,2.0,blockage,carry_in,True,,1,11.0,E2,none
+train/outlet2/S1_outlet2_002.wav,S1,outlet2,anomaly_outlet,6.3,12.3,38,1,2.0,blockage,hit,False,5.2,0,11.0,E2,none
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E2,none
+train/outlet2/S3_outlet2_002.wav,S3,outlet2,anomaly_outlet,5.8,11.8,38,0,2.0,blockage,miss,False,,0,11.0,E2,none
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2,none
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E2,none
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,5.0,0,10.5,E2,none
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E2,none
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2,none
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,0,2.0,blockage,miss,False,,0,11.0,E2,none
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,0,2.0,blockage,miss,False,,0,11.0,E2,none
+train/sham_inlet/S1_sham_inlet_001.wav,S1,sham_inlet,sham,6.8,12.8,38,2,,nuisance,nuisance,False,2.2,1,11.0,E2,none
+train/sham_inlet/S1_sham_inlet_002.wav,S1,sham_inlet,sham,7.4,13.4,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_inlet/S3_sham_inlet_001.wav,S3,sham_inlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_inlet/S3_sham_inlet_002.wav,S3,sham_inlet,sham,7.1,13.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E2,none
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E2,none
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E2,none
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,5.6,0,11.0,E2,none
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E2,none
+train/sham_outlet/S1_sham_outlet_001.wav,S1,sham_outlet,sham,6.8,12.8,38,1,,nuisance,carry_in,True,,1,11.0,E2,none
+train/sham_outlet/S1_sham_outlet_002.wav,S1,sham_outlet,sham,6.0,12.0,38,0,,nuisance,quiet,False,,0,10.5,E2,none
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_outlet/S3_sham_outlet_001.wav,S3,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_outlet/S3_sham_outlet_002.wav,S3,sham_outlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E2,none
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2,none
+train/door/S1_door_001.wav,S1,door,distractor,6.1,12.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E3,none
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E3,none
+train/door/S3_door_001.wav,S3,door,distractor,7.8,13.8,38,1,,nuisance,nuisance,False,2.7,0,11.0,E3,none
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E3,none
+train/inlet1/S1_inlet1_001.wav,S1,inlet1,anomaly_inlet,7.5,13.5,38,1,1.0,blockage,carry_in,True,,1,10.5,E3,none
+train/inlet1/S1_inlet1_002.wav,S1,inlet1,anomaly_inlet,6.9,12.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E3,none
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E3,none
+train/inlet1/S3_inlet1_002.wav,S3,inlet1,anomaly_inlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E3,none
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E3,none
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,none
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E3,none
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E3,none
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E3,none
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E3,none
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E3,none
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,1,2.0,blockage,hit,False,2.0999999999999996,0,11.0,E3,none
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E3,none
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.4000000000000004,0,11.0,E3,none
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,1,2.0,blockage,hit,False,3.3,0,11.0,E3,none
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E3,none
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.0,0,10.5,E3,none
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E3,none
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E3,none
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E3,none
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,none
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E3,none
+train/normal/S1_normal_001.wav,S1,normal,normal,,,118,2,,,,False,,2,59.0,E3,none
+train/normal/S1_normal_002.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S1_normal_005.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S1_normal_006.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,E3,none
+train/normal/S3_normal_001.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S3_normal_003.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S3_normal_004.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S3_normal_005.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,1,,,,False,,1,59.0,E3,none
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E3,none
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,none
+train/off/S2_off_001.wav,S2,off,off,,,18,1,,,,False,,1,9.0,E3,none
+train/off/S4_off_001.wav,S4,off,off,,,18,1,,,,False,,1,9.0,E3,none
+train/off/S5_off_001.wav,S5,off,off,,,18,1,,,,False,,1,9.0,E3,none
+train/off/S6_off_001.wav,S6,off,off,,,18,1,,,,False,,1,9.0,E3,none
+train/outlet1/S1_outlet1_002.wav,S1,outlet1,anomaly_outlet,7.3,13.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E3,none
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E3,none
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E3,none
+train/outlet1/S3_outlet1_002.wav,S3,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.5,0,10.5,E3,none
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,none
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,none
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.0,0,10.5,E3,none
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,E3,none
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,2.3,0,11.0,E3,none
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E3,none
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E3,none
+train/outlet2/S1_outlet2_001.wav,S1,outlet2,anomaly_outlet,7.1,13.1,38,1,2.0,blockage,carry_in,True,,1,11.0,E3,none
+train/outlet2/S1_outlet2_002.wav,S1,outlet2,anomaly_outlet,6.3,12.3,38,1,2.0,blockage,hit,False,5.2,0,11.0,E3,none
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E3,none
+train/outlet2/S3_outlet2_002.wav,S3,outlet2,anomaly_outlet,5.8,11.8,38,0,2.0,blockage,miss,False,,0,11.0,E3,none
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E3,none
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E3,none
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,3.0,0,10.5,E3,none
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E3,none
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E3,none
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,1,2.0,blockage,hit,False,4.1,0,11.0,E3,none
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,1,2.0,blockage,hit,False,3.3,0,11.0,E3,none
+train/sham_inlet/S1_sham_inlet_001.wav,S1,sham_inlet,sham,6.8,12.8,38,2,,nuisance,nuisance,False,4.7,1,11.0,E3,none
+train/sham_inlet/S1_sham_inlet_002.wav,S1,sham_inlet,sham,7.4,13.4,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_inlet/S3_sham_inlet_001.wav,S3,sham_inlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_inlet/S3_sham_inlet_002.wav,S3,sham_inlet,sham,7.1,13.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E3,none
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E3,none
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E3,none
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,5.6,0,11.0,E3,none
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E3,none
+train/sham_outlet/S1_sham_outlet_001.wav,S1,sham_outlet,sham,6.8,12.8,38,1,,nuisance,carry_in,True,,1,11.0,E3,none
+train/sham_outlet/S1_sham_outlet_002.wav,S1,sham_outlet,sham,6.0,12.0,38,0,,nuisance,quiet,False,,0,10.5,E3,none
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_outlet/S3_sham_outlet_001.wav,S3,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_outlet/S3_sham_outlet_002.wav,S3,sham_outlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E3,none
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E3,none
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,1,,nuisance,nuisance,False,3.7,0,11.0,E3,none
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E3,none
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,Ecal_E2,none
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,Ecal_E2,none
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,none
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,Ecal_E2,none
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,Ecal_E2,none
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,Ecal_E2,none
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,Ecal_E2,none
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,none
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,none
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,Ecal_E2,none
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,1,2.0,blockage,hit,False,2.0999999999999996,0,11.0,Ecal_E2,none
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,Ecal_E2,none
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,none
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,none
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,Ecal_E2,none
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.5,0,10.5,Ecal_E2,none
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.8,0,11.0,Ecal_E2,none
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,Ecal_E2,none
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,1.5,0,10.5,Ecal_E2,none
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,Ecal_E2,none
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,Ecal_E2,none
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,Ecal_E2,none
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,Ecal_E2,none
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,none
+train/off/S2_off_001.wav,S2,off,off,,,18,1,,,,False,,1,9.0,Ecal_E2,none
+train/off/S4_off_001.wav,S4,off,off,,,18,1,,,,False,,1,9.0,Ecal_E2,none
+train/off/S5_off_001.wav,S5,off,off,,,18,1,,,,False,,1,9.0,Ecal_E2,none
+train/off/S6_off_001.wav,S6,off,off,,,18,1,,,,False,,1,9.0,Ecal_E2,none
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,1.7999999999999998,0,11.0,Ecal_E2,none
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,none
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,none
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,none
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.5,0,10.5,Ecal_E2,none
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,Ecal_E2,none
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,2.3,0,11.0,Ecal_E2,none
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,Ecal_E2,none
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,none
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,none
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,none
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,Ecal_E2,none
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,4.0,0,10.5,Ecal_E2,none
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,none
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,none
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,1,2.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,none
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,none
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,1,,nuisance,nuisance,False,2.0999999999999996,0,11.0,Ecal_E2,none
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,1,,nuisance,nuisance,False,4.7,0,11.0,Ecal_E2,none
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.3,0,11.0,Ecal_E2,none
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,Ecal_E2,none
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,none
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E2_4sess,none
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E2_4sess,none
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2_4sess,none
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2_4sess,none
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E2_4sess,none
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E2_4sess,none
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E2_4sess,none
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2_4sess,none
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2_4sess,none
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E2_4sess,none
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,2,2.0,blockage,hit,False,2.0999999999999996,1,11.0,E2_4sess,none
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,1.5,0,10.5,E2_4sess,none
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.9000000000000004,0,11.0,E2_4sess,none
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,none
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E2_4sess,none
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.5,0,10.5,E2_4sess,none
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E2_4sess,none
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E2_4sess,none
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E2_4sess,none
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E2_4sess,none
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E2_4sess,none
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,E2_4sess,none
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E2_4sess,none
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,none
+train/off/S2_off_001.wav,S2,off,off,,,18,1,,,,False,,1,9.0,E2_4sess,none
+train/off/S4_off_001.wav,S4,off,off,,,18,1,,,,False,,1,9.0,E2_4sess,none
+train/off/S5_off_001.wav,S5,off,off,,,18,1,,,,False,,1,9.0,E2_4sess,none
+train/off/S6_off_001.wav,S6,off,off,,,18,1,,,,False,,1,9.0,E2_4sess,none
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,2,1.0,blockage,hit,False,1.7999999999999998,1,11.0,E2_4sess,none
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,none
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,none
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,none
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.5,0,10.5,E2_4sess,none
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,E2_4sess,none
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,2.3,0,11.0,E2_4sess,none
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E2_4sess,none
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,none
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,none
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,none
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E2_4sess,none
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E2_4sess,none
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,none
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,none
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,none
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,none
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,1,,nuisance,nuisance,False,3.0999999999999996,0,11.0,E2_4sess,none
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,1,,nuisance,nuisance,False,5.7,0,11.0,E2_4sess,none
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E2_4sess,none
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,6.1,0,11.0,E2_4sess,none
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E2_4sess,none
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E2_4sess,none
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,none
+train/door/S1_door_001.wav,S1,door,distractor,6.1,12.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E1,oof gate
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E1,oof gate
+train/door/S3_door_001.wav,S3,door,distractor,7.8,13.8,38,1,,nuisance,nuisance,False,2.7,0,11.0,E1,oof gate
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E1,oof gate
+train/inlet1/S1_inlet1_001.wav,S1,inlet1,anomaly_inlet,7.5,13.5,38,1,1.0,blockage,carry_in,True,,1,10.5,E1,oof gate
+train/inlet1/S1_inlet1_002.wav,S1,inlet1,anomaly_inlet,6.9,12.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E1,oof gate
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E1,oof gate
+train/inlet1/S3_inlet1_002.wav,S3,inlet1,anomaly_inlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E1,oof gate
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E1,oof gate
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,oof gate
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E1,oof gate
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E1,oof gate
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E1,oof gate
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E1,oof gate
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E1,oof gate
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,1,2.0,blockage,hit,False,2.0999999999999996,0,11.0,E1,oof gate
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E1,oof gate
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.4000000000000004,0,11.0,E1,oof gate
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,1,2.0,blockage,hit,False,3.3,0,11.0,E1,oof gate
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E1,oof gate
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.5,0,10.5,E1,oof gate
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E1,oof gate
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E1,oof gate
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E1,oof gate
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,oof gate
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E1,oof gate
+train/normal/S1_normal_001.wav,S1,normal,normal,,,118,4,,,,False,,4,59.0,E1,oof gate
+train/normal/S1_normal_002.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S1_normal_005.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S1_normal_006.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,E1,oof gate
+train/normal/S3_normal_001.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S3_normal_003.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S3_normal_004.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S3_normal_005.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,2,,,,False,,2,59.0,E1,oof gate
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E1,oof gate
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E1,oof gate
+train/off/S2_off_001.wav,S2,off,off,,,18,0,,,,False,,0,9.0,E1,oof gate
+train/off/S4_off_001.wav,S4,off,off,,,18,0,,,,False,,0,9.0,E1,oof gate
+train/off/S5_off_001.wav,S5,off,off,,,18,0,,,,False,,0,9.0,E1,oof gate
+train/off/S6_off_001.wav,S6,off,off,,,18,0,,,,False,,0,9.0,E1,oof gate
+train/outlet1/S1_outlet1_002.wav,S1,outlet1,anomaly_outlet,7.3,13.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E1,oof gate
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E1,oof gate
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E1,oof gate
+train/outlet1/S3_outlet1_002.wav,S3,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.5,0,10.5,E1,oof gate
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,oof gate
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E1,oof gate
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.0,0,10.5,E1,oof gate
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,1.5,0,10.5,E1,oof gate
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,1.7999999999999998,0,11.0,E1,oof gate
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E1,oof gate
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E1,oof gate
+train/outlet2/S1_outlet2_001.wav,S1,outlet2,anomaly_outlet,7.1,13.1,38,1,2.0,blockage,carry_in,True,,1,11.0,E1,oof gate
+train/outlet2/S1_outlet2_002.wav,S1,outlet2,anomaly_outlet,6.3,12.3,38,1,2.0,blockage,hit,False,5.2,0,11.0,E1,oof gate
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E1,oof gate
+train/outlet2/S3_outlet2_002.wav,S3,outlet2,anomaly_outlet,5.8,11.8,38,0,2.0,blockage,miss,False,,0,11.0,E1,oof gate
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E1,oof gate
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E1,oof gate
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,5.0,0,10.5,E1,oof gate
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E1,oof gate
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,1,2.0,blockage,hit,False,6.4,0,11.0,E1,oof gate
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,1,2.0,blockage,hit,False,4.1,0,11.0,E1,oof gate
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,1,2.0,blockage,hit,False,3.3,0,11.0,E1,oof gate
+train/sham_inlet/S1_sham_inlet_001.wav,S1,sham_inlet,sham,6.8,12.8,38,3,,nuisance,nuisance,False,0.7000000000000002,2,11.0,E1,oof gate
+train/sham_inlet/S1_sham_inlet_002.wav,S1,sham_inlet,sham,7.4,13.4,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_inlet/S3_sham_inlet_001.wav,S3,sham_inlet,sham,6.8,12.8,38,1,,nuisance,nuisance,False,5.2,0,11.0,E1,oof gate
+train/sham_inlet/S3_sham_inlet_002.wav,S3,sham_inlet,sham,7.1,13.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E1,oof gate
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E1,oof gate
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E1,oof gate
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,5.6,0,11.0,E1,oof gate
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.3,0,11.0,E1,oof gate
+train/sham_outlet/S1_sham_outlet_001.wav,S1,sham_outlet,sham,6.8,12.8,38,1,,nuisance,carry_in,True,,1,11.0,E1,oof gate
+train/sham_outlet/S1_sham_outlet_002.wav,S1,sham_outlet,sham,6.0,12.0,38,0,,nuisance,quiet,False,,0,10.5,E1,oof gate
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_outlet/S3_sham_outlet_001.wav,S3,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_outlet/S3_sham_outlet_002.wav,S3,sham_outlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E1,oof gate
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E1,oof gate
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,1,,nuisance,nuisance,False,3.7,0,11.0,E1,oof gate
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E1,oof gate
+train/door/S1_door_001.wav,S1,door,distractor,6.1,12.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E2,oof gate
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E2,oof gate
+train/door/S3_door_001.wav,S3,door,distractor,7.8,13.8,38,1,,nuisance,nuisance,False,2.7,0,11.0,E2,oof gate
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E2,oof gate
+train/inlet1/S1_inlet1_001.wav,S1,inlet1,anomaly_inlet,7.5,13.5,38,1,1.0,blockage,carry_in,True,,1,10.5,E2,oof gate
+train/inlet1/S1_inlet1_002.wav,S1,inlet1,anomaly_inlet,6.9,12.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,oof gate
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,oof gate
+train/inlet1/S3_inlet1_002.wav,S3,inlet1,anomaly_inlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.8,0,11.0,E2,oof gate
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,oof gate
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E2,oof gate
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E2,oof gate
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E2,oof gate
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2,oof gate
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2,oof gate
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E2,oof gate
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,2,2.0,blockage,hit,False,2.0999999999999996,0,11.0,E2,oof gate
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E2,oof gate
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,oof gate
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,1,2.0,blockage,hit,False,3.8,0,11.0,E2,oof gate
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E2,oof gate
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.0,0,10.5,E2,oof gate
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E2,oof gate
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E2,oof gate
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E2,oof gate
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E2,oof gate
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E2,oof gate
+train/normal/S1_normal_001.wav,S1,normal,normal,,,118,2,,,,False,,2,59.0,E2,oof gate
+train/normal/S1_normal_002.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S1_normal_005.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S1_normal_006.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S3_normal_001.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S3_normal_003.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S3_normal_004.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S3_normal_005.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,1,,,,False,,1,59.0,E2,oof gate
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E2,oof gate
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2,oof gate
+train/off/S2_off_001.wav,S2,off,off,,,18,0,,,,False,,0,9.0,E2,oof gate
+train/off/S4_off_001.wav,S4,off,off,,,18,0,,,,False,,0,9.0,E2,oof gate
+train/off/S5_off_001.wav,S5,off,off,,,18,0,,,,False,,0,9.0,E2,oof gate
+train/off/S6_off_001.wav,S6,off,off,,,18,0,,,,False,,0,9.0,E2,oof gate
+train/outlet1/S1_outlet1_002.wav,S1,outlet1,anomaly_outlet,7.3,13.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E2,oof gate
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E2,oof gate
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,oof gate
+train/outlet1/S3_outlet1_002.wav,S3,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,3.0,0,10.5,E2,oof gate
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,oof gate
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,oof gate
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.0,0,10.5,E2,oof gate
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,E2,oof gate
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,1.7999999999999998,0,11.0,E2,oof gate
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E2,oof gate
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2,oof gate
+train/outlet2/S1_outlet2_001.wav,S1,outlet2,anomaly_outlet,7.1,13.1,38,1,2.0,blockage,carry_in,True,,1,11.0,E2,oof gate
+train/outlet2/S1_outlet2_002.wav,S1,outlet2,anomaly_outlet,6.3,12.3,38,1,2.0,blockage,hit,False,5.2,0,11.0,E2,oof gate
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E2,oof gate
+train/outlet2/S3_outlet2_002.wav,S3,outlet2,anomaly_outlet,5.8,11.8,38,0,2.0,blockage,miss,False,,0,11.0,E2,oof gate
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2,oof gate
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E2,oof gate
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,5.0,0,10.5,E2,oof gate
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E2,oof gate
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2,oof gate
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,0,2.0,blockage,miss,False,,0,11.0,E2,oof gate
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,0,2.0,blockage,miss,False,,0,11.0,E2,oof gate
+train/sham_inlet/S1_sham_inlet_001.wav,S1,sham_inlet,sham,6.8,12.8,38,2,,nuisance,nuisance,False,2.2,1,11.0,E2,oof gate
+train/sham_inlet/S1_sham_inlet_002.wav,S1,sham_inlet,sham,7.4,13.4,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_inlet/S3_sham_inlet_001.wav,S3,sham_inlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_inlet/S3_sham_inlet_002.wav,S3,sham_inlet,sham,7.1,13.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E2,oof gate
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E2,oof gate
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E2,oof gate
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,5.6,0,11.0,E2,oof gate
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E2,oof gate
+train/sham_outlet/S1_sham_outlet_001.wav,S1,sham_outlet,sham,6.8,12.8,38,1,,nuisance,carry_in,True,,1,11.0,E2,oof gate
+train/sham_outlet/S1_sham_outlet_002.wav,S1,sham_outlet,sham,6.0,12.0,38,0,,nuisance,quiet,False,,0,10.5,E2,oof gate
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_outlet/S3_sham_outlet_001.wav,S3,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_outlet/S3_sham_outlet_002.wav,S3,sham_outlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E2,oof gate
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2,oof gate
+train/door/S1_door_001.wav,S1,door,distractor,6.1,12.1,38,1,,nuisance,nuisance,False,3.4000000000000004,0,11.0,E3,oof gate
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E3,oof gate
+train/door/S3_door_001.wav,S3,door,distractor,7.8,13.8,38,1,,nuisance,nuisance,False,2.7,0,11.0,E3,oof gate
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E3,oof gate
+train/inlet1/S1_inlet1_001.wav,S1,inlet1,anomaly_inlet,7.5,13.5,38,1,1.0,blockage,carry_in,True,,1,10.5,E3,oof gate
+train/inlet1/S1_inlet1_002.wav,S1,inlet1,anomaly_inlet,6.9,12.9,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E3,oof gate
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E3,oof gate
+train/inlet1/S3_inlet1_002.wav,S3,inlet1,anomaly_inlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E3,oof gate
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E3,oof gate
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,oof gate
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E3,oof gate
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E3,oof gate
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E3,oof gate
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E3,oof gate
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E3,oof gate
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,1,2.0,blockage,hit,False,2.0999999999999996,0,11.0,E3,oof gate
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E3,oof gate
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.4000000000000004,0,11.0,E3,oof gate
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,1,2.0,blockage,hit,False,3.3,0,11.0,E3,oof gate
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E3,oof gate
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.0,0,10.5,E3,oof gate
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E3,oof gate
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E3,oof gate
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E3,oof gate
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,oof gate
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E3,oof gate
+train/normal/S1_normal_001.wav,S1,normal,normal,,,118,2,,,,False,,2,59.0,E3,oof gate
+train/normal/S1_normal_002.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S1_normal_005.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S1_normal_006.wav,S1,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,E3,oof gate
+train/normal/S3_normal_001.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S3_normal_003.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S3_normal_004.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S3_normal_005.wav,S3,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,1,,,,False,,1,59.0,E3,oof gate
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E3,oof gate
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E3,oof gate
+train/off/S2_off_001.wav,S2,off,off,,,18,0,,,,False,,0,9.0,E3,oof gate
+train/off/S4_off_001.wav,S4,off,off,,,18,0,,,,False,,0,9.0,E3,oof gate
+train/off/S5_off_001.wav,S5,off,off,,,18,0,,,,False,,0,9.0,E3,oof gate
+train/off/S6_off_001.wav,S6,off,off,,,18,0,,,,False,,0,9.0,E3,oof gate
+train/outlet1/S1_outlet1_002.wav,S1,outlet1,anomaly_outlet,7.3,13.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E3,oof gate
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,2.3,0,11.0,E3,oof gate
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E3,oof gate
+train/outlet1/S3_outlet1_002.wav,S3,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.5,0,10.5,E3,oof gate
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,oof gate
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E3,oof gate
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.0,0,10.5,E3,oof gate
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,E3,oof gate
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,2.3,0,11.0,E3,oof gate
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E3,oof gate
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E3,oof gate
+train/outlet2/S1_outlet2_001.wav,S1,outlet2,anomaly_outlet,7.1,13.1,38,1,2.0,blockage,carry_in,True,,1,11.0,E3,oof gate
+train/outlet2/S1_outlet2_002.wav,S1,outlet2,anomaly_outlet,6.3,12.3,38,1,2.0,blockage,hit,False,5.2,0,11.0,E3,oof gate
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E3,oof gate
+train/outlet2/S3_outlet2_002.wav,S3,outlet2,anomaly_outlet,5.8,11.8,38,0,2.0,blockage,miss,False,,0,11.0,E3,oof gate
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E3,oof gate
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E3,oof gate
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,3.0,0,10.5,E3,oof gate
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E3,oof gate
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E3,oof gate
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,1,2.0,blockage,hit,False,4.1,0,11.0,E3,oof gate
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,1,2.0,blockage,hit,False,3.3,0,11.0,E3,oof gate
+train/sham_inlet/S1_sham_inlet_001.wav,S1,sham_inlet,sham,6.8,12.8,38,2,,nuisance,nuisance,False,4.7,1,11.0,E3,oof gate
+train/sham_inlet/S1_sham_inlet_002.wav,S1,sham_inlet,sham,7.4,13.4,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_inlet/S3_sham_inlet_001.wav,S3,sham_inlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_inlet/S3_sham_inlet_002.wav,S3,sham_inlet,sham,7.1,13.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E3,oof gate
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E3,oof gate
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E3,oof gate
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,5.6,0,11.0,E3,oof gate
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E3,oof gate
+train/sham_outlet/S1_sham_outlet_001.wav,S1,sham_outlet,sham,6.8,12.8,38,1,,nuisance,carry_in,True,,1,11.0,E3,oof gate
+train/sham_outlet/S1_sham_outlet_002.wav,S1,sham_outlet,sham,6.0,12.0,38,0,,nuisance,quiet,False,,0,10.5,E3,oof gate
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_outlet/S3_sham_outlet_001.wav,S3,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_outlet/S3_sham_outlet_002.wav,S3,sham_outlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E3,oof gate
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E3,oof gate
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,1,,nuisance,nuisance,False,3.7,0,11.0,E3,oof gate
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,1,,nuisance,nuisance,False,3.9000000000000004,0,11.0,E3,oof gate
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,Ecal_E2,oof gate
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,Ecal_E2,oof gate
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,oof gate
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,Ecal_E2,oof gate
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,Ecal_E2,oof gate
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,Ecal_E2,oof gate
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,Ecal_E2,oof gate
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,oof gate
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,oof gate
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,Ecal_E2,oof gate
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,1,2.0,blockage,hit,False,2.0999999999999996,0,11.0,Ecal_E2,oof gate
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,Ecal_E2,oof gate
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,oof gate
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,oof gate
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,Ecal_E2,oof gate
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.5,0,10.5,Ecal_E2,oof gate
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.8,0,11.0,Ecal_E2,oof gate
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,Ecal_E2,oof gate
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,1.5,0,10.5,Ecal_E2,oof gate
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,Ecal_E2,oof gate
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,Ecal_E2,oof gate
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,Ecal_E2,oof gate
+train/off/S2_off_001.wav,S2,off,off,,,18,0,,,,False,,0,9.0,Ecal_E2,oof gate
+train/off/S4_off_001.wav,S4,off,off,,,18,0,,,,False,,0,9.0,Ecal_E2,oof gate
+train/off/S5_off_001.wav,S5,off,off,,,18,0,,,,False,,0,9.0,Ecal_E2,oof gate
+train/off/S6_off_001.wav,S6,off,off,,,18,0,,,,False,,0,9.0,Ecal_E2,oof gate
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,1,1.0,blockage,hit,False,1.7999999999999998,0,11.0,Ecal_E2,oof gate
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,oof gate
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,oof gate
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,oof gate
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.5,0,10.5,Ecal_E2,oof gate
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,Ecal_E2,oof gate
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,2.3,0,11.0,Ecal_E2,oof gate
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,Ecal_E2,oof gate
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,Ecal_E2,oof gate
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,oof gate
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,oof gate
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,Ecal_E2,oof gate
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,1,2.0,blockage,hit,False,4.0,0,10.5,Ecal_E2,oof gate
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,oof gate
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,oof gate
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,1,2.0,blockage,hit,False,1.5999999999999996,0,11.0,Ecal_E2,oof gate
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,0,2.0,blockage,miss,False,,0,11.0,Ecal_E2,oof gate
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,1,,nuisance,nuisance,False,2.0999999999999996,0,11.0,Ecal_E2,oof gate
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,1,,nuisance,nuisance,False,4.7,0,11.0,Ecal_E2,oof gate
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.3,0,11.0,Ecal_E2,oof gate
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,Ecal_E2,oof gate
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,Ecal_E2,oof gate
+train/door/S2_door_001.wav,S2,door,distractor,5.5,11.5,38,1,,nuisance,nuisance,False,3.0,0,10.5,E2_4sess,oof gate
+train/door/S6_door_001.wav,S6,door,distractor,6.8,12.8,38,1,,nuisance,nuisance,False,5.7,0,11.0,E2_4sess,oof gate
+train/inlet1/S2_inlet1_002.wav,S2,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2_4sess,oof gate
+train/inlet1/S4_inlet1_002.wav,S4,inlet1,anomaly_inlet,7.4,13.4,38,1,1.0,blockage,hit,False,2.0999999999999996,0,11.0,E2_4sess,oof gate
+train/inlet1/S5_inlet1_001.wav,S5,inlet1,anomaly_inlet,7.6,13.6,38,1,1.0,blockage,hit,False,1.9000000000000004,0,11.0,E2_4sess,oof gate
+train/inlet1/S5_inlet1_003.wav,S5,inlet1,anomaly_inlet,6.6,12.6,38,1,1.0,blockage,hit,False,1.4000000000000004,0,11.0,E2_4sess,oof gate
+train/inlet1/S5_inlet1_004.wav,S5,inlet1,anomaly_inlet,6.3,12.3,38,1,1.0,blockage,hit,False,1.7000000000000002,0,11.0,E2_4sess,oof gate
+train/inlet1/S6_inlet1_002.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2_4sess,oof gate
+train/inlet1/S6_inlet1_003.wav,S6,inlet1,anomaly_inlet,6.4,12.4,38,1,1.0,blockage,hit,False,1.5999999999999996,0,11.0,E2_4sess,oof gate
+train/inlet1/S6_inlet1_004.wav,S6,inlet1,anomaly_inlet,7.9,13.9,38,1,1.0,blockage,hit,False,1.0999999999999996,0,11.0,E2_4sess,oof gate
+train/inlet2/S2_inlet2_001.wav,S2,inlet2,anomaly_inlet,5.4,11.4,38,2,2.0,blockage,hit,False,2.0999999999999996,1,11.0,E2_4sess,oof gate
+train/inlet2/S2_inlet2_002.wav,S2,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,1.5,0,10.5,E2_4sess,oof gate
+train/inlet2/S4_inlet2_001.wav,S4,inlet2,anomaly_inlet,7.1,13.1,38,1,2.0,blockage,hit,False,2.9000000000000004,0,11.0,E2_4sess,oof gate
+train/inlet2/S4_inlet2_002.wav,S4,inlet2,anomaly_inlet,6.2,12.2,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,oof gate
+train/inlet2/S5_inlet2_001.wav,S5,inlet2,anomaly_inlet,6.0,12.0,38,1,2.0,blockage,hit,False,2.5,0,10.5,E2_4sess,oof gate
+train/inlet2/S5_inlet2_002.wav,S5,inlet2,anomaly_inlet,7.0,13.0,38,1,2.0,blockage,hit,False,3.5,0,10.5,E2_4sess,oof gate
+train/inlet2/S5_inlet2_003.wav,S5,inlet2,anomaly_inlet,5.7,11.7,38,1,2.0,blockage,hit,False,2.3,0,11.0,E2_4sess,oof gate
+train/inlet2/S5_inlet2_004.wav,S5,inlet2,anomaly_inlet,7.7,13.7,38,1,2.0,blockage,hit,False,1.7999999999999998,0,11.0,E2_4sess,oof gate
+train/inlet2/S6_inlet2_002.wav,S6,inlet2,anomaly_inlet,8.0,14.0,38,1,2.0,blockage,hit,False,2.0,0,10.5,E2_4sess,oof gate
+train/inlet2/S6_inlet2_003.wav,S6,inlet2,anomaly_inlet,5.1,11.1,38,1,2.0,blockage,hit,False,1.9000000000000004,0,11.0,E2_4sess,oof gate
+train/inlet2/S6_inlet2_004.wav,S6,inlet2,anomaly_inlet,5.8,11.8,38,1,2.0,blockage,hit,False,2.7,0,11.0,E2_4sess,oof gate
+train/normal/S2_normal_002.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S2_normal_004.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S2_normal_005.wav,S2,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S2_normal_006.wav,S2,normal,normal,,,118,1,,,,False,,1,59.0,E2_4sess,oof gate
+train/normal/S4_normal_001.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S4_normal_002.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S4_normal_004.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S4_normal_005.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S4_normal_006.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S4_normal_008.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S4_normal_009.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S4_normal_010.wav,S4,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_001.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_002.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_003.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_004.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_005.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_006.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_007.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_008.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_010.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_012.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_013.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_014.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_015.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_017.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_018.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S5_normal_020.wav,S5,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_001.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_002.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_005.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_006.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_008.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_010.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_011.wav,S6,normal,normal,,,118,1,,,,False,,1,59.0,E2_4sess,oof gate
+train/normal/S6_normal_012.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_013.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_016.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_018.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/normal/S6_normal_019.wav,S6,normal,normal,,,118,0,,,,False,,0,59.0,E2_4sess,oof gate
+train/off/S2_off_001.wav,S2,off,off,,,18,0,,,,False,,0,9.0,E2_4sess,oof gate
+train/off/S4_off_001.wav,S4,off,off,,,18,0,,,,False,,0,9.0,E2_4sess,oof gate
+train/off/S5_off_001.wav,S5,off,off,,,18,0,,,,False,,0,9.0,E2_4sess,oof gate
+train/off/S6_off_001.wav,S6,off,off,,,18,0,,,,False,,0,9.0,E2_4sess,oof gate
+train/outlet1/S2_outlet1_001.wav,S2,outlet1,anomaly_outlet,7.7,13.7,38,2,1.0,blockage,hit,False,1.7999999999999998,1,11.0,E2_4sess,oof gate
+train/outlet1/S2_outlet1_002.wav,S2,outlet1,anomaly_outlet,5.1,11.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,oof gate
+train/outlet1/S4_outlet1_002.wav,S4,outlet1,anomaly_outlet,6.1,12.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,oof gate
+train/outlet1/S5_outlet1_001.wav,S5,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,oof gate
+train/outlet1/S5_outlet1_004.wav,S5,outlet1,anomaly_outlet,7.5,13.5,38,1,1.0,blockage,hit,False,2.5,0,10.5,E2_4sess,oof gate
+train/outlet1/S6_outlet1_001.wav,S6,outlet1,anomaly_outlet,6.0,12.0,38,1,1.0,blockage,hit,False,2.0,0,10.5,E2_4sess,oof gate
+train/outlet1/S6_outlet1_002.wav,S6,outlet1,anomaly_outlet,5.2,11.2,38,1,1.0,blockage,hit,False,2.3,0,11.0,E2_4sess,oof gate
+train/outlet1/S6_outlet1_003.wav,S6,outlet1,anomaly_outlet,5.3,11.3,38,1,1.0,blockage,hit,False,2.2,0,11.0,E2_4sess,oof gate
+train/outlet1/S6_outlet1_004.wav,S6,outlet1,anomaly_outlet,7.1,13.1,38,1,1.0,blockage,hit,False,2.4000000000000004,0,11.0,E2_4sess,oof gate
+train/outlet2/S2_outlet2_002.wav,S2,outlet2,anomaly_outlet,5.3,11.3,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,oof gate
+train/outlet2/S4_outlet2_001.wav,S4,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,oof gate
+train/outlet2/S5_outlet2_001.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E2_4sess,oof gate
+train/outlet2/S5_outlet2_002.wav,S5,outlet2,anomaly_outlet,5.0,11.0,38,0,2.0,blockage,miss,False,,0,10.5,E2_4sess,oof gate
+train/outlet2/S5_outlet2_003.wav,S5,outlet2,anomaly_outlet,7.1,13.1,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,oof gate
+train/outlet2/S6_outlet2_001.wav,S6,outlet2,anomaly_outlet,7.6,13.6,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,oof gate
+train/outlet2/S6_outlet2_003.wav,S6,outlet2,anomaly_outlet,6.4,12.4,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,oof gate
+train/outlet2/S6_outlet2_004.wav,S6,outlet2,anomaly_outlet,6.7,12.7,38,0,2.0,blockage,miss,False,,0,11.0,E2_4sess,oof gate
+train/sham_inlet/S2_sham_inlet_001.wav,S2,sham_inlet,sham,5.4,11.4,38,1,,nuisance,nuisance,False,3.0999999999999996,0,11.0,E2_4sess,oof gate
+train/sham_inlet/S2_sham_inlet_002.wav,S2,sham_inlet,sham,7.3,13.3,38,1,,nuisance,nuisance,False,5.7,0,11.0,E2_4sess,oof gate
+train/sham_inlet/S4_sham_inlet_002.wav,S4,sham_inlet,sham,6.7,12.7,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
+train/sham_inlet/S5_sham_inlet_001.wav,S5,sham_inlet,sham,6.4,12.4,38,1,,nuisance,nuisance,False,3.5999999999999996,0,11.0,E2_4sess,oof gate
+train/sham_inlet/S5_sham_inlet_002.wav,S5,sham_inlet,sham,7.7,13.7,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
+train/sham_inlet/S5_sham_inlet_004.wav,S5,sham_inlet,sham,7.9,13.9,38,1,,nuisance,nuisance,False,6.1,0,11.0,E2_4sess,oof gate
+train/sham_inlet/S6_sham_inlet_001.wav,S6,sham_inlet,sham,7.7,13.7,38,1,,nuisance,nuisance,False,2.8,0,11.0,E2_4sess,oof gate
+train/sham_outlet/S2_sham_outlet_001.wav,S2,sham_outlet,sham,5.9,11.9,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
+train/sham_outlet/S4_sham_outlet_002.wav,S4,sham_outlet,sham,6.8,12.8,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
+train/sham_outlet/S5_sham_outlet_001.wav,S5,sham_outlet,sham,8.0,14.0,38,0,,nuisance,quiet,False,,0,10.5,E2_4sess,oof gate
+train/sham_outlet/S5_sham_outlet_002.wav,S5,sham_outlet,sham,7.1,13.1,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
+train/sham_outlet/S5_sham_outlet_004.wav,S5,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
+train/sham_outlet/S6_sham_outlet_002.wav,S6,sham_outlet,sham,5.8,11.8,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
+train/sham_outlet/S6_sham_outlet_003.wav,S6,sham_outlet,sham,5.1,11.1,38,0,,nuisance,quiet,False,,0,11.0,E2_4sess,oof gate
